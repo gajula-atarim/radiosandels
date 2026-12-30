@@ -998,3 +998,10 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
 /* every pill button renders its look on the inner anchor */
 .rs-ghost-d .elementor-button,.rs-solid .elementor-button,.rs-ghost .elementor-button{
   display:inline-flex;align-items:center;justify-content:center;gap:12px;line-height:1}
+
+/* nav items: the reference anchor is content-box, so its 10px padding sits
+   outside the 44px min-height (64px tall); and the list must not be a list */
+.rs-hdr-nav ul.hfe-nav-menu li{display:flex;list-style:none;margin:0}
+.rs-hdr-nav a.hfe-menu-item{box-sizing:content-box}
+/* the UAE template wrapper sits outside .rs-hdr and must not leak theme defaults */
+header.elementor-location-header,.ehf-header header{background:#0A0907;color:#F6F1E7}
