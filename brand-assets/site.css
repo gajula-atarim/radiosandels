@@ -962,3 +962,8 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
 
 .rs-tile-link{position:absolute;inset:0;z-index:5;display:block;text-indent:-9999px;overflow:hidden}
 .rs-tile-link:focus-visible{outline:2px solid #FBEB1E;outline-offset:-4px}
+
+/* The reference page sets no body line-height, so small labels inherit `normal`
+   and the kit supplies explicit line-heights where it wants them. The theme's
+   global 1.5 was inflating every label; restore the reference's inherited value. */
+.rs-hero,.rs-st,.rs-g,.rs-hdr{line-height:normal}
