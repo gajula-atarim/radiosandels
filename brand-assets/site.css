@@ -586,10 +586,20 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
 
 /* -- the week -- */
 .rs-wk-tabs{margin-top:34px}
-.rs-wk-tabs .e-n-tab-title{font-family:Archivo;font-weight:800;font-size:13px;letter-spacing:.18em;
-  text-transform:uppercase;border-radius:999px;min-height:54px;padding:0 30px;border:1px solid rgba(10,9,7,.3);
-  background:transparent;color:#0A0907}
-.rs-wk-tabs .e-n-tab-title[aria-selected="true"]{background:#FBEB1E;border-color:#FBEB1E;color:#0A0907}
+/* day tabs: the design uses an ink fill for the active day and an outlined
+   pill for the rest. Elementor's own tab colours must be overridden on both. */
+.rs-wk-tabs .e-n-tabs-heading{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.rs-wk-tabs .e-n-tab-title{font-family:Archivo!important;font-weight:800!important;font-size:13px!important;
+  letter-spacing:.18em!important;text-transform:uppercase;border-radius:999px!important;
+  min-height:54px;padding:0 30px!important;border:1px solid rgba(10,9,7,.3)!important;
+  background:transparent!important;color:#0A0907!important;width:auto!important;flex:none}
+.rs-wk-tabs .e-n-tab-title *{color:inherit!important;font:inherit!important}
+.rs-wk-tabs .e-n-tab-title[aria-selected="true"],
+.rs-wk-tabs .e-n-tab-title.e-active{background:#0A0907!important;border-color:#0A0907!important;color:#F6F1E7!important}
+.rs-wk-tabs .e-n-tab-title:hover:not([aria-selected="true"]){border-color:#0A0907!important}
+/* the kit's cards are content-box, as in the reference rail */
+.rs-wk-card{box-sizing:content-box}
+.rs-wk-pane .rs-wk-tape{margin:0 0 34px}
 .rs-wk-pane{padding:24px 0 0}
 .rs-wk-card{background:#0A0907;color:#F6F1E7;border-radius:20px;padding:36px 30px 30px;
   display:flex;flex-direction:column;gap:14px;min-height:260px}
