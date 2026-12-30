@@ -561,7 +561,7 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
   background:none;border:0;border-bottom:1px solid rgba(246,241,231,.4);border-radius:0;
   font-family:Archivo;font-size:14px;font-weight:700;letter-spacing:normal;text-transform:none;
   color:#F6F1E7;text-decoration:none}
-.rs-hlink .elementor-button:hover{color:#FBEB1E;border-bottom-color:#FBEB1E;background:none;box-shadow:none}
+.rs-hlink .elementor-button:hover,.rs-hlink a:hover{color:#FBEB1E!important;border-bottom-color:#FBEB1E;background:none;box-shadow:none}
 
 /* -- stat strip -- */
 .rs-st{background:#0A0907;border-bottom:1px solid #1A1711}
@@ -630,7 +630,7 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
 .rs-tile-n{font-family:Anton;font-size:clamp(30px,3.6vw,54px);line-height:1;color:#F6F1E7}
 .rs-tile-p{margin:12px 0 0;max-width:520px;font-size:15px;line-height:1.6;color:#C9C0B2}
 .rs-tile-s{margin-top:10px;font-size:14px;color:#C9C0B2}
-.rs-tile:hover{transform:translateY(-4px)}
+
 .rs-roster-h{display:flex;align-items:baseline;gap:16px;margin-top:38px;padding-top:26px;border-top:1px solid #241F16}
 .rs-roster-q{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:22px;color:#9B948A}
 .rs-ppl-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr));
