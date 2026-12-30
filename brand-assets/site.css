@@ -959,3 +959,5 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
 /* both voices tiles are links to the newsroom in the reference */
 .rs-tile{cursor:pointer}
 .rs-tile>a.e-con-link,.rs-tile>a.elementor-element-overlay{position:absolute;inset:0;z-index:4}
+.rs-tile-link{position:absolute;inset:0;z-index:5;display:block;text-indent:-9999px;overflow:hidden}
+.rs-tile-link:focus-visible{outline:2px solid #FBEB1E;outline-offset:-4px}
