@@ -1,0 +1,194 @@
+[
+  {
+    "file": "assets/logo/avainlippu-finnish-service-mark.png",
+    "bytes": 48277,
+    "blob_id": "6f5a669573efcacf53a468a04e873e5c",
+    "uses": 1
+  },
+  {
+    "file": "assets/logo/hero-radio-cutout.png",
+    "bytes": 164648,
+    "blob_id": "19dac738ada0f1a40337648488f13938",
+    "uses": 1
+  },
+  {
+    "file": "assets/logo/intro-grain-texture.png",
+    "bytes": 80517,
+    "blob_id": "b3b75a08816b6689eeb7e38502f26ce3",
+    "uses": 1
+  },
+  {
+    "file": "assets/logo/radio-sandels-logo-white.png",
+    "bytes": 298446,
+    "blob_id": "64b980c6308f476b16f7bacce6f0a509",
+    "uses": 3
+  },
+  {
+    "file": "assets/partners/alapitkan-nuorisoseura.png",
+    "bytes": 110450,
+    "blob_id": "ab3b4458ca5ded30b64dd01a13bd3546",
+    "uses": 2
+  },
+  {
+    "file": "assets/partners/ilveskasino.png",
+    "bytes": 5479,
+    "blob_id": "1240a5cd8fe46da2d4d5d5ac1c954c0c",
+    "uses": 2
+  },
+  {
+    "file": "assets/partners/iskelmaviikko.png",
+    "bytes": 8077,
+    "blob_id": "c831ea1e7929531adf573fbc44c8428e",
+    "uses": 2
+  },
+  {
+    "file": "assets/partners/kellopuoti.png",
+    "bytes": 3900,
+    "blob_id": "29d8a0dfbe308fbf120cebd38ae5fc6c",
+    "uses": 2
+  },
+  {
+    "file": "assets/partners/kipina-media.png",
+    "bytes": 196443,
+    "blob_id": "dec533e73105f68bf031657e1c8b0322",
+    "uses": 2
+  },
+  {
+    "file": "assets/partners/kylpylahotelli-rauhalahti.png",
+    "bytes": 65238,
+    "blob_id": "c9ff26d3daa5154c70988862081bd8c6",
+    "uses": 2
+  },
+  {
+    "file": "assets/partners/ponsse.png",
+    "bytes": 19757,
+    "blob_id": "e8644eba45fd436d7d3f7541bd8f35bf",
+    "uses": 2
+  },
+  {
+    "file": "assets/partners/rukajarvi-keskus.png",
+    "bytes": 161906,
+    "blob_id": "0785320fa96920576ea51eb99e2d0a62",
+    "uses": 2
+  },
+  {
+    "file": "assets/partners/savon-eramessut.png",
+    "bytes": 231886,
+    "blob_id": "f46394cf91a8395f7d40a9a2c32a1d43",
+    "uses": 2
+  },
+  {
+    "file": "assets/partners/spa-hotel-runni.png",
+    "bytes": 19590,
+    "blob_id": "74565b82d19356e8c2bd8de38f9e03ed",
+    "uses": 2
+  },
+  {
+    "file": "assets/partners/vaateliike-singi.png",
+    "bytes": 5747,
+    "blob_id": "56a10abec968b90a83ccb428f40ed428",
+    "uses": 2
+  },
+  {
+    "file": "assets/partners/vierem\u00e4n-hippos.png",
+    "bytes": 126180,
+    "blob_id": "d148c25d2d300f8a4b2a07053ce9720e",
+    "uses": 2
+  },
+  {
+    "file": "assets/photos/advertise-mainoskuva.jpg",
+    "bytes": 28405,
+    "blob_id": "f445f39924de95006ab1c09370dbff6c",
+    "uses": 1
+  },
+  {
+    "file": "assets/photos/advertise-shopfront-kauppakatu.jpg",
+    "bytes": 131666,
+    "blob_id": "b1ba15dc2e3daaedf703ddc255257ef0",
+    "uses": 1
+  },
+  {
+    "file": "assets/photos/hero-1-studio-iisalmi.jpg",
+    "bytes": 122858,
+    "blob_id": "02ca6ab36f9a34da0fd3281fd63cb937",
+    "uses": 2
+  },
+  {
+    "file": "assets/photos/hero-2-radiogaala-stage.jpg",
+    "bytes": 81995,
+    "blob_id": "b48c70bf34952d40aacf001928069315",
+    "uses": 1
+  },
+  {
+    "file": "assets/photos/hero-3-team-summer-deck.jpg",
+    "bytes": 195482,
+    "blob_id": "ad964405f59a9f5f086d0650152d0ad8",
+    "uses": 1
+  },
+  {
+    "file": "assets/photos/hero-4-radiogaala-red-carpet.jpg",
+    "bytes": 95860,
+    "blob_id": "297213c6e1aa3b4508722729122f3de3",
+    "uses": 1
+  },
+  {
+    "file": "assets/photos/news-sisu-award.jpg",
+    "bytes": 112566,
+    "blob_id": "2d02c5e52b903d4ca9a97fe481be1fbf",
+    "uses": 1
+  },
+  {
+    "file": "assets/photos/voices-team-banner.jpg",
+    "bytes": 385301,
+    "blob_id": "506f32b54c95b01c0440698b2721b7c0",
+    "uses": 1
+  },
+  {
+    "file": "assets/team/antti-hirsaho.jpg",
+    "bytes": 48206,
+    "blob_id": "67574a79d9ffd78110a5042f8eb80a6d",
+    "uses": 1
+  },
+  {
+    "file": "assets/team/arttu-hamalainen.jpg",
+    "bytes": 34643,
+    "blob_id": "8478e50d5403d31513cf45bb5beb450c",
+    "uses": 1
+  },
+  {
+    "file": "assets/team/eira-randelin.jpg",
+    "bytes": 32447,
+    "blob_id": "0dfe79737b4b178547c15751526fcc85",
+    "uses": 1
+  },
+  {
+    "file": "assets/team/juhani-forsman.jpg",
+    "bytes": 23897,
+    "blob_id": "5235637633ab9d8e65c92f3a09fa3aa0",
+    "uses": 1
+  },
+  {
+    "file": "assets/team/jussi-tuovinen.jpg",
+    "bytes": 33498,
+    "blob_id": "f8473e493a94eaa641a0388d0f7158ef",
+    "uses": 1
+  },
+  {
+    "file": "assets/team/kari-kinnunen.jpg",
+    "bytes": 57172,
+    "blob_id": "ecd275593cc74fefd6b61949d4890cfd",
+    "uses": 1
+  },
+  {
+    "file": "assets/team/kati-rissanen.jpg",
+    "bytes": 44606,
+    "blob_id": "412869eb5c904e10466b9ac8388115ec",
+    "uses": 1
+  },
+  {
+    "file": "assets/team/teva-glad.jpg",
+    "bytes": 39014,
+    "blob_id": "58a0e34c51c7e3d268fde676dff26396",
+    "uses": 1
+  }
+]
