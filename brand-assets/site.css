@@ -1024,3 +1024,5 @@ header.elementor-location-header,.ehf-header header{background:#0A0907;color:#F6
 /* Reach rows: the reference row's content box is 45px (border box 72). Elementor's
    border-box plus a different inherited size lands it at 57, so pin the box. */
 .rs-gr{min-height:72px}
+/* the reference spaces the side column with its own margins, not widget gaps */
+.rs-gside .elementor-widget{margin:0}
