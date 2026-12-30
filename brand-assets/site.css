@@ -1036,3 +1036,13 @@ header.elementor-location-header,.ehf-header header{background:#0A0907;color:#F6
 .rs-gmap>.elementor-widget-html>.elementor-widget-container{height:100%}
 .rs-gmap svg{width:100%;height:100%;max-height:none;display:block}
 @media (max-width:980px){.rs-gmap{min-height:520px}}
+
+/* ===== MISSING FROM THE SUPPLIED KIT (2) =====
+   The kit's README states every animation sits inside a reduced-motion query,
+   but three in the page body are not covered: the week tape marquee and the two
+   equaliser sets. A marquee that cannot be stopped fails WCAG 2.2.2, so they are
+   added here. (The intro's 20 animations are covered by hiding it entirely.) */
+@media (prefers-reduced-motion: reduce){
+  .rs-wk-tape>div,.rs-wk-eq i,.rs-ppl-eq i{animation:none!important}
+  .rs-wk-tape>div{transform:none!important}
+}
