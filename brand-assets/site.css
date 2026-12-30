@@ -979,3 +979,17 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
    outside the clamp()-ed 320px track (372px visually). Elementor's global
    border-box was eating it. Match the design. */
 .rs-nc,.rs-trip{box-sizing:content-box}
+
+/* The kit's pill classes are written for anchors. On an Elementor button widget
+   they land on the WRAPPER, so its padding/borders offset the real <a> inside
+   (same fault as the hero CTA). Neutralise the wrapper; style the button. */
+.elementor-widget-button.rs-pill,.elementor-widget-button.rs-solid,
+.elementor-widget-button.rs-ghost,.elementor-widget-button.rs-ghost-d{
+  background:none;border:0;border-radius:0;padding:0;min-height:0;width:auto;
+  display:inline-flex;box-shadow:none;transform:none;letter-spacing:normal}
+.elementor-widget-button.rs-pill:hover,.elementor-widget-button.rs-solid:hover,
+.elementor-widget-button.rs-ghost:hover,.elementor-widget-button.rs-ghost-d:hover{
+  background:none;box-shadow:none;transform:none}
+/* every pill button renders its look on the inner anchor */
+.rs-ghost-d .elementor-button,.rs-solid .elementor-button,.rs-ghost .elementor-button{
+  display:inline-flex;align-items:center;justify-content:center;gap:12px;line-height:1}
