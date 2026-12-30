@@ -529,7 +529,7 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
 .rs-hero{padding:0;display:flex;align-items:flex-end}
 .rs-hero .rs-hp{z-index:0}
 .rs-hp,.rs-hp .e-con-inner{padding:0;gap:0}
-.rs-strip{animation-delay:0s;gap:0;padding:0;flex-wrap:nowrap}
+.rs-strip{animation-delay:6.6s;gap:0;padding:0;flex-wrap:nowrap}
 .rs-sf{flex:0 0 20%!important;width:20%!important;padding:0;gap:0}
 .rs-sf .elementor-widget,.rs-sf .elementor-widget-container{height:100%;width:100%;margin:0}
 .rs-sf img{width:100%;height:100%;object-fit:cover;display:block}
@@ -779,3 +779,75 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
   .e-con.rs-hcta{--width:100%}
   .rs-hcta>.elementor-widget{--width:100%}
 }
+
+/* ===== intro clip host — the CRT overlay is fixed, so its container must take no space ===== */
+.e-con.rs-intro-host{--min-height:0px;--width:100%;--gap:0px;
+  --padding-block-start:0px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
+.rs-intro-host{height:0;overflow:visible}
+.rs-intro-host .elementor-widget-html{margin:0}
+@media (prefers-reduced-motion: reduce){.rs-intro-host{display:none}}
+
+/* ===== transmitter map ===== */
+.e-con.rs-gmap{--width:auto;--flex-grow:1;--flex-shrink:1;--flex-basis:380px;--gap:0px;
+  --padding-block-start:0px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
+.rs-gmap svg{width:100%;height:auto;display:block;max-height:620px}
+.rs-gmap .elementor-widget-container{width:100%}
+
+/* ===== UAE header ===== */
+.e-con.rs-hdr{--flex-direction:row;--flex-wrap:nowrap;--align-items:center;--width:100%;
+  --gap:18px;--row-gap:18px;--column-gap:18px;
+  --padding-block-start:14px;--padding-block-end:14px;--padding-inline-start:40px;--padding-inline-end:40px}
+.rs-hdr{position:relative;z-index:40;background:#0A0907;border-bottom:1px solid #2A2419;
+  max-width:1440px;margin:0 auto}
+.e-con.rs-hdr-l{--width:auto;--flex-grow:0;--flex-shrink:0;--gap:0px;
+  --padding-block-start:0px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:18px}
+.rs-hdr-l{border-right:1px solid #241F16}
+.rs-hdr-logo img{width:196px;height:68px;object-fit:contain;display:block}
+.e-con.rs-hdr-c{--width:auto;--flex-grow:1;--flex-shrink:1;--gap:0px;min-width:0;
+  --padding-block-start:0px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
+.e-con.rs-hdr-r{--width:auto;--flex-grow:0;--flex-shrink:0;--gap:0px;
+  --padding-block-start:0px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
+.rs-hdr-nav .hfe-nav-menu__layout-horizontal .hfe-nav-menu{display:flex;flex-wrap:nowrap;overflow-x:auto;
+  scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.rs-hdr-nav .hfe-nav-menu__layout-horizontal .hfe-nav-menu::-webkit-scrollbar{display:none}
+.rs-hdr-nav .menu-item a.hfe-menu-item{padding:10px 11px!important;min-height:44px;display:flex;align-items:center;
+  white-space:nowrap;font-family:Archivo;font-size:12.5px;font-weight:700;color:#C9C0B2;text-decoration:none;
+  position:relative;transition:color .25s}
+.rs-hdr-nav .menu-item a.hfe-menu-item::after{content:"";position:absolute;left:11px;right:11px;bottom:7px;height:1px;
+  background:#FBEB1E;transform:scaleX(0);transform-origin:left;transition:transform .32s cubic-bezier(.2,.8,.2,1)}
+.rs-hdr-nav .menu-item a.hfe-menu-item:hover{color:#F6F1E7}
+.rs-hdr-nav .menu-item a.hfe-menu-item:hover::after{transform:scaleX(1)}
+.rs-hdr-cta .elementor-button{background:#FBEB1E;color:#0A0907;border:1px solid #FBEB1E;border-radius:999px;
+  min-height:46px;padding:0 20px;font-family:Archivo;font-weight:800;font-size:12px;letter-spacing:.18em;
+  text-transform:uppercase;white-space:nowrap}
+.rs-hdr-cta .elementor-button:hover{background:#F7E000;border-color:#F7E000;color:#0A0907}
+@media (max-width:980px){
+  .e-con.rs-hdr{--flex-wrap:wrap;--padding-inline-start:20px;--padding-inline-end:20px}
+  .rs-hdr-logo img{width:150px;height:52px}
+  .e-con.rs-hdr-c{--flex-basis:100%;order:3}
+  .rs-hdr-l{border-right:0}
+}
+
+/* ===== UAE footer ===== */
+.e-con.rs-ft-top{--flex-direction:row;--flex-wrap:wrap;--align-items:flex-start;--width:100%;
+  --gap:34px;--row-gap:34px;--column-gap:34px;
+  --padding-block-start:30px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
+.e-con.rs-ft-cl{--width:auto;--flex-grow:999;--flex-shrink:1;--flex-basis:460px;--gap:22px;
+  --padding-block-start:0px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
+.e-con.rs-ft-cr{--width:auto;--flex-grow:1;--flex-shrink:1;--flex-basis:280px;--gap:0px;
+  --padding-block-start:0px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
+.rs-ft-p{margin:0;font-size:17px;line-height:1.62;color:#C9C0B2;max-width:560px}
+.rs-ft-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.rs-ft-ad{font-style:normal;font-size:15px;line-height:1.7;color:#C9C0B2}
+.rs-ft-pt-h{margin-top:56px}
+.rs-ft-logo{width:200px;height:auto;display:block;margin-bottom:18px}
+.rs-ft-blurb{margin:0;font-size:14px;line-height:1.6;color:#9B948A;max-width:320px}
+.rs-ft-f{margin-top:12px;font-family:Anton;font-size:24px;color:#FBEB1E}
+.rs-ft-links{display:flex;flex-wrap:wrap;gap:20px;margin-top:18px;font-size:13px}
+.rs-ft-links a{color:#9B948A;text-decoration:none}
+.rs-ft-links a:hover{color:#FDF48A}
+.rs-ft-tag{margin-top:14px;font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-size:20px;color:#8A8276}
+.rs-ft-legal{display:flex;align-items:center;gap:16px;margin-top:48px;padding-top:28px;border-top:1px solid #241F16;
+  font-size:13px;color:#9B948A}
+.rs-ft-legal img{width:54px;height:auto;flex:none}
+.rs-ft-legal-s{color:#79736A;margin-top:3px}
