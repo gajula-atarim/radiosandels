@@ -661,8 +661,7 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
 /* -- advertise --
    Values taken verbatim from the reference's inline styles. */
 .rs-adshot{padding:0;gap:0}
-.rs-adcap{margin-top:12px;font-family:Archivo;font-size:11px;font-weight:800;
-  letter-spacing:.2em;text-transform:uppercase;color:#9B948A}
+
 .rs-ad-row{margin-top:34px;gap:34px;padding:0;align-items:center;max-width:1180px}
 .rs-ad-c{padding:0;align-items:flex-start}
 .rs-lead-ad{margin:0;max-width:none;font-size:21px;line-height:1.55;color:#F6F1E7}
@@ -680,6 +679,8 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
 .rs-who{padding-left:0;padding-right:0;gap:0}
 .rs-who .rs-eyebrow{color:#9B948A}
 .rs-who-p{margin:12px 0 0;max-width:560px;font-size:15px;line-height:1.65;color:#9B948A}
+/* the reference leaves table cells at `normal`; the theme applies 1.5 */
+.rs-tb th,.rs-tb td{line-height:normal}
 .rs-tb th{width:20.9%}
 .rs-tb .rs-tb-n{width:28.3%}
 .rs-tb .rs-tb-r{width:13.8%}
