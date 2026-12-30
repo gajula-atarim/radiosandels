@@ -534,7 +534,7 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
    Elementor plumbing, and the two inline overrides the reference markup carried. */
 /* the kit hard-codes min-height:840px, which pushes the CTAs below the fold on
    a laptop; follow the viewport instead so they always clear it */
-.rs-hero{padding:0;color:#F6F1E7;line-height:normal;min-height:clamp(540px,72vh,740px)}
+.rs-hero{padding:0;color:#F6F1E7;line-height:normal;min-height:clamp(580px,76vh,800px)}
 .rs-hero .elementor-widget{margin:0}
 .rs-hp{padding:0;gap:0;z-index:0}
 .rs-strip{animation-delay:6.6s;gap:0;padding:0;flex-wrap:nowrap}
@@ -742,7 +742,7 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
    custom properties. Single-class rules lose to it, so every container layout
    override below is written as `.e-con.<class>` and sets Elementor's own variables. */
 
-.e-con.e-flex.rs-hero{--justify-content:flex-end;--gap:0px;--row-gap:0px;--column-gap:0px;--min-height:clamp(540px,72vh,740px);
+.e-con.e-flex.rs-hero{--justify-content:flex-end;--gap:0px;--row-gap:0px;--column-gap:0px;--min-height:clamp(580px,76vh,800px);
   --padding-block-start:0px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
 .e-con.e-flex.rs-hp{--gap:0px;--row-gap:0px;--column-gap:0px;--width:100%;
   --padding-block-start:0px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
@@ -816,13 +816,13 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
 @media (max-width:1100px){
   .e-con.e-flex.rs-g{--padding-block-start:72px;--padding-block-end:72px;--padding-inline-start:28px;--padding-inline-end:28px}
   
-  .e-con.e-flex.rs-hero{--min-height:clamp(500px,70vh,640px)}
+  .e-con.e-flex.rs-hero{--min-height:clamp(540px,74vh,700px)}
 }
 @media (max-width:780px){
   .e-con.e-flex.rs-g{--padding-block-start:56px;--padding-block-end:56px;--padding-inline-start:20px;--padding-inline-end:20px}
   
   .e-con.e-flex.rs-hcard{--padding-inline-start:20px;--padding-inline-end:20px;--padding-block-end:48px}
-  .e-con.e-flex.rs-hero{--min-height:clamp(460px,68vh,600px)}
+  .e-con.e-flex.rs-hero{--min-height:clamp(500px,72vh,660px)}
   .e-con.e-flex.rs-hcta{--width:100%}
   .rs-hcta>.elementor-widget{--width:100%}
 }
@@ -1120,5 +1120,5 @@ header.elementor-location-header,.ehf-header header{background:#0A0907;color:#F6
 /* a touch more air between the two rows than the kit's 12px */
 .rs-pt + .rs-pt{margin-top:20px}
 
-@media (max-width:1100px){.rs-hero{min-height:clamp(500px,70vh,640px)}}
-@media (max-width:780px){.rs-hero{min-height:clamp(460px,68vh,600px)}}
+@media (max-width:1100px){.rs-hero{min-height:clamp(540px,74vh,700px)}}
+@media (max-width:780px){.rs-hero{min-height:clamp(500px,72vh,660px)}}
