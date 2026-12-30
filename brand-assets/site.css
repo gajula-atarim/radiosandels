@@ -1050,9 +1050,12 @@ header.elementor-location-header,.ehf-header header{background:#0A0907;color:#F6
 /* ===== two faults found by the section-by-section visual diff ===== */
 /* 1. the small voices tile: the reference image fills the whole tile
       (width/height 100%, cover). Elementor's wrappers broke height:100%. */
-.rs-tile-sm,.rs-tile-sm .elementor-widget-image,
-.rs-tile-sm .elementor-widget-image>.elementor-widget-container{height:100%}
-.rs-tile-sm .elementor-widget-image{display:block}
+/* the tile must stretch with its flex row (align-items:stretch), and only the
+   image chain inside it takes height:100% — setting it on the tile itself
+   resolves against an auto-height parent and collapses the stretch */
+.rs-tile-sm{align-self:stretch}
+.rs-tile-sm .elementor-widget-image,
+.rs-tile-sm .elementor-widget-image>.elementor-widget-container{height:100%;display:block}
 .rs-tile-sm img{width:100%;height:100%;min-height:300px;object-fit:cover;display:block}
 
 /* 2. the sales table: the theme draws a border on every cell. The reference
