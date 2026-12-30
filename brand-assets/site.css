@@ -974,3 +974,8 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
    and the kit supplies explicit line-heights where it wants them. The theme's
    global 1.5 was inflating every label; restore the reference's inherited value. */
 .rs-hero,.rs-st,.rs-g,.rs-hdr{line-height:normal}
+
+/* The reference renders the rail cards content-box, so the kit's 26px padding sits
+   outside the clamp()-ed 320px track (372px visually). Elementor's global
+   border-box was eating it. Match the design. */
+.rs-nc,.rs-trip{box-sizing:content-box}
