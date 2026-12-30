@@ -861,7 +861,9 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
    but never defines @keyframes rsDial, so the frequency-tuning dial stayed invisible.
    Reconstructed to sit in the sweep window: rsSweep runs 27%->46%, the colour bars
    clear at 27%, and "SIGNAL LOCKED" (rsT2) lands at 46%. */
-@keyframes rsDial{0%,26%{opacity:0}30%,44%{opacity:1}48%,100%{opacity:0}}
+@keyframes rsDial{0%,28%{opacity:0}33%,40%{opacity:1}44%,100%{opacity:0}}
+/* timed against the kit's own stages: rsBars clears at 28%, rsSweep runs 27%->46%,
+   rsT2 (SIGNAL LOCKED) starts at 44%. The dial owns the gap between them. */
 @media (prefers-reduced-motion: reduce){.rs-dial{animation:none;opacity:0}}
 
 /* ===== mobile: the UAE horizontal menu must scroll inside its column, not push the page ===== */
@@ -880,3 +882,6 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
   .rs-fl,.rs-ft-links a,.rs-ppl .rs-ln{min-height:44px;display:flex;align-items:center}
   .rs-tb-p a{min-height:44px;display:inline-flex;align-items:center}
 }
+
+/* Skip intro: dismiss the overlay immediately */
+.rs-intro.rs-intro-skipped{opacity:0!important;visibility:hidden!important;animation:none!important}
