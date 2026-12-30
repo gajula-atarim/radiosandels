@@ -675,17 +675,15 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
   font-size:13px;letter-spacing:.18em;text-transform:uppercase}
 .rs-solid .elementor-button:hover{background:#F7E000;border-color:#F7E000;color:#0A0907;
   box-shadow:0 10px 24px rgba(251,235,30,.40)}
-.rs-step-h{font-size:19px;font-weight:700;color:#F6F1E7;margin-bottom:8px}
-.rs-step-b{margin:0;font-size:15px;line-height:1.6;color:#9B948A}
+/* the kit sizes the steps and the sales table; only the reference's inline
+   column widths and the grey "Who to call" eyebrow belong here */
 .rs-who{padding-left:0;padding-right:0;gap:0}
-.rs-who-p{margin:10px 0 0;font-size:15px;color:#9B948A}
-.rs-tb th,.rs-tb td{padding:14px 12px;border-bottom:1px solid #241F16;font-size:15px;vertical-align:middle}
-.rs-tb th{color:#FBEB1E;font-family:Archivo;font-weight:800;font-size:11px;letter-spacing:.2em;
-  text-transform:uppercase;white-space:nowrap}
-.rs-tb-n{font-weight:700;color:#F6F1E7}
-.rs-tb-r{color:#9B948A}
-.rs-tb-p a{color:#FBEB1E;text-decoration:none;white-space:nowrap}
-.rs-tb-p a:hover{color:#FDF48A}
+.rs-who .rs-eyebrow{color:#9B948A}
+.rs-who-p{margin:12px 0 0;max-width:560px;font-size:15px;line-height:1.65;color:#9B948A}
+.rs-tb th{width:20.9%}
+.rs-tb .rs-tb-n{width:28.3%}
+.rs-tb .rs-tb-r{width:13.8%}
+.rs-tb .rs-tb-p{width:37%}
 
 /* -- watermark -- */
 .rs-g>.elementor-widget .rs-wm,.rs-wm{z-index:1}
