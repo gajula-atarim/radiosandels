@@ -564,7 +564,7 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
 .rs-hlink .elementor-button:hover{color:#FBEB1E;border-bottom-color:#FBEB1E;background:none;box-shadow:none}
 
 /* -- stat strip -- */
-.rs-st{background:#0A0907;padding:0 40px 30px;border-bottom:1px solid #1A1711}
+.rs-st{background:#0A0907;border-bottom:1px solid #1A1711}
 .rs-st-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(170px,100%),1fr));
   gap:22px;max-width:1440px;margin:0 auto;padding:14px 0 0;width:100%}
 .rs-stat{color:#F6F1E7}
@@ -730,7 +730,7 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
   --padding-block-start:0px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
 
 .e-con.e-flex.rs-st-grid{--flex-direction:row;--flex-wrap:wrap;--gap:22px;--row-gap:22px;--column-gap:22px;--width:100%;
-  --padding-block-start:14px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
+  --padding-block-start:14px;--padding-block-end:30px;--padding-inline-start:40px;--padding-inline-end:40px}
 .e-con.e-flex.rs-stat{--width:auto;--flex-grow:1;--flex-shrink:1;--flex-basis:170px;--gap:0px;--row-gap:0px;--column-gap:0px;
   --padding-block-start:36px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
 
@@ -772,19 +772,19 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
 
 .e-con.e-flex.rs-g,.e-con.e-flex.rs-st{--width:100%}
 .e-con.e-flex.rs-g{--padding-block-start:88px;--padding-block-end:88px;--padding-inline-start:40px;--padding-inline-end:40px}
-.e-con.e-flex.rs-st{--padding-block-start:0px;--padding-block-end:30px;--padding-inline-start:40px;--padding-inline-end:40px}
+.e-con.e-flex.rs-st{--padding-block-start:0px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
 
 /* the week: show cards sit in a rail inside a text widget — give it room */
 .rs-wk-pane .elementor-widget-container{width:100%}
 
 @media (max-width:1100px){
   .e-con.e-flex.rs-g{--padding-block-start:72px;--padding-block-end:72px;--padding-inline-start:28px;--padding-inline-end:28px}
-  .e-con.e-flex.rs-st{--padding-inline-start:28px;--padding-inline-end:28px}
+  
   .e-con.e-flex.rs-hero{--min-height:680px}
 }
 @media (max-width:780px){
   .e-con.e-flex.rs-g{--padding-block-start:56px;--padding-block-end:56px;--padding-inline-start:20px;--padding-inline-end:20px}
-  .e-con.e-flex.rs-st{--padding-inline-start:20px;--padding-inline-end:20px}
+  
   .e-con.e-flex.rs-hcard{--padding-inline-start:20px;--padding-inline-end:20px;--padding-block-end:48px}
   .e-con.e-flex.rs-hero{--min-height:620px}
   .e-con.e-flex.rs-hcta{--width:100%}
@@ -914,3 +914,30 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
   width:clamp(104px,10.4vw,150px);margin:0 0 20px;z-index:auto;display:block}
 .rs-hpn-in .rs-hradio img{width:100%;height:auto;display:block}
 @media (max-width:780px){.rs-hpn-in .rs-hradio{width:96px;margin-bottom:14px}}
+
+/* ===== stat strip: tuning ruler, baseline and sweeping needle (kit markup restored) ===== */
+.rs-st-deco{position:static;margin:0}
+.rs-st-deco .elementor-widget-container{position:static}
+.e-con.e-flex.rs-st-deco{--min-height:0px;--padding-block-start:0px;--padding-block-end:0px}
+.rs-st-grid{position:relative;z-index:2;max-width:1440px;margin:0 auto}
+.rs-stat:hover .rs-stat-u{width:54px;background:#FBEB1E}
+#stat1 .rs-stat{animation-delay:.05s}#stat2 .rs-stat{animation-delay:.18s}
+#stat3 .rs-stat{animation-delay:.31s}#stat4 .rs-stat{animation-delay:.44s}
+
+/* reach: the hint line under the online card */
+.rs-gnote{margin:20px 0 0;font-size:13px;line-height:1.6;color:#8A8276}
+
+/* footer logo: the reference sets it inline at 148x44 */
+.rs-ft-logo{width:148px!important;height:44px!important;object-fit:contain;
+  object-position:left center;display:block;margin-bottom:18px}
+
+/* the kit's rail scrollbar is tuned for dark grounds; soften it on the ivory sections */
+.rs-g-ivory .rs-rail::-webkit-scrollbar-thumb{background:rgba(10,9,7,.22)}
+.rs-g-ivory .rs-rail{scrollbar-color:rgba(10,9,7,.22) transparent}
+
+@media (max-width:1100px){
+  .e-con.e-flex.rs-st-grid{--padding-inline-start:28px;--padding-inline-end:28px}
+}
+@media (max-width:780px){
+  .e-con.e-flex.rs-st-grid{--padding-inline-start:20px;--padding-inline-end:20px}
+}
