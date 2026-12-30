@@ -692,3 +692,90 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
   .rs-strip{animation:none}
   .rs-nc:hover,.rs-wk-card:hover,.rs-ppl:hover,.rs-tile:hover,.rs-gnet:hover{transform:none}
 }
+
+/* ===== Elementor container layout overrides =====
+   Elementor's `.e-con.e-flex` rule is specificity 0,2,0 and drives layout through
+   custom properties. Single-class rules lose to it, so every container layout
+   override below is written as `.e-con.<class>` and sets Elementor's own variables. */
+
+.e-con.rs-hero{--justify-content:flex-end;--gap:0px;--row-gap:0px;--column-gap:0px;--min-height:840px;
+  --padding-block-start:0px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
+.e-con.rs-hp{--gap:0px;--row-gap:0px;--column-gap:0px;--width:100%;
+  --padding-block-start:0px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
+.e-con.rs-strip{--flex-direction:row;--flex-wrap:nowrap;--width:500%;--gap:0px;--row-gap:0px;--column-gap:0px;
+  --padding-block-start:0px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
+.e-con.rs-sf{--width:20%;--flex-grow:0;--flex-shrink:0;--flex-basis:20%;--gap:0px;--row-gap:0px;--column-gap:0px;
+  --padding-block-start:0px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
+.e-con.rs-hcard{--width:100%;--gap:0px;--row-gap:0px;--column-gap:0px;
+  --padding-block-start:0px;--padding-block-end:68px;--padding-inline-start:40px;--padding-inline-end:40px}
+.e-con.rs-hpn-in{--width:100%;--gap:0px;--row-gap:0px;--column-gap:0px;
+  --padding-block-start:0px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
+.e-con.rs-hcta{--flex-direction:row;--flex-wrap:wrap;--align-items:center;--width:auto;
+  --gap:14px;--row-gap:14px;--column-gap:14px;
+  --padding-block-start:0px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
+.rs-hcta>.elementor-widget{--width:auto}
+
+.e-con.rs-inner{--width:100%;--gap:0px;--row-gap:0px;--column-gap:0px;
+  --padding-block-start:0px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
+
+.e-con.rs-st-grid{--flex-direction:row;--flex-wrap:wrap;--gap:22px;--row-gap:22px;--column-gap:22px;--width:100%;
+  --padding-block-start:14px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
+.e-con.rs-stat{--width:auto;--flex-grow:1;--flex-shrink:1;--flex-basis:170px;--gap:0px;--row-gap:0px;--column-gap:0px;
+  --padding-block-start:36px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
+
+.e-con.rs-geo{--flex-direction:row;--flex-wrap:wrap;--align-items:flex-start;--width:100%;
+  --gap:34px;--row-gap:34px;--column-gap:34px;
+  --padding-block-start:0px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
+.e-con.rs-gcol{--width:auto;--flex-grow:1;--flex-shrink:1;--flex-basis:420px;--gap:0px;--row-gap:0px;--column-gap:0px;
+  --padding-block-start:0px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
+.e-con.rs-gcol-side{--flex-basis:320px}
+
+.e-con.rs-wk-pane{--width:100%;--gap:0px;--row-gap:0px;--column-gap:0px;
+  --padding-block-start:24px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
+.e-con.rs-wk-foot{--flex-direction:row;--flex-wrap:wrap;--align-items:center;--width:100%;
+  --gap:28px;--row-gap:28px;--column-gap:28px;
+  --padding-block-start:36px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
+
+.e-con.rs-tiles{--flex-direction:row;--flex-wrap:wrap;--align-items:stretch;--width:100%;
+  --gap:28px;--row-gap:28px;--column-gap:28px;
+  --padding-block-start:0px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
+.e-con.rs-tile{--gap:0px;--row-gap:0px;--column-gap:0px;
+  --padding-block-start:0px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
+.e-con.rs-tile-lg{--width:auto;--flex-grow:999;--flex-shrink:1;--flex-basis:560px}
+.e-con.rs-tile-sm{--width:auto;--flex-grow:1;--flex-shrink:1;--flex-basis:320px}
+
+.e-con.rs-adshot{--width:100%;--gap:0px;--row-gap:0px;--column-gap:0px;
+  --padding-block-start:0px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
+.e-con.rs-ad-row{--flex-direction:row;--flex-wrap:wrap;--align-items:center;--width:100%;
+  --gap:34px;--row-gap:34px;--column-gap:34px;
+  --padding-block-start:0px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
+.e-con.rs-ad-c{--width:auto;--flex-grow:1;--flex-shrink:1;--flex-basis:420px;--align-items:flex-start;
+  --gap:22px;--row-gap:22px;--column-gap:22px;
+  --padding-block-start:0px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
+.e-con.rs-ad-i{--width:auto;--flex-grow:1;--flex-shrink:1;--flex-basis:300px;
+  --padding-block-start:0px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
+.e-con.rs-who{--width:100%;--gap:0px;--row-gap:0px;--column-gap:0px;
+  --padding-block-start:32px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
+.e-con.rs-news-cta{--width:100%;--align-items:flex-start;
+  --padding-block-start:30px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
+
+.e-con.rs-g,.e-con.rs-st{--width:100%}
+.e-con.rs-g{--padding-block-start:88px;--padding-block-end:88px;--padding-inline-start:40px;--padding-inline-end:40px}
+.e-con.rs-st{--padding-block-start:0px;--padding-block-end:30px;--padding-inline-start:40px;--padding-inline-end:40px}
+
+/* the week: show cards sit in a rail inside a text widget — give it room */
+.rs-wk-pane .elementor-widget-container{width:100%}
+
+@media (max-width:1100px){
+  .e-con.rs-g{--padding-block-start:72px;--padding-block-end:72px;--padding-inline-start:28px;--padding-inline-end:28px}
+  .e-con.rs-st{--padding-inline-start:28px;--padding-inline-end:28px}
+  .e-con.rs-hero{--min-height:680px}
+}
+@media (max-width:780px){
+  .e-con.rs-g{--padding-block-start:56px;--padding-block-end:56px;--padding-inline-start:20px;--padding-inline-end:20px}
+  .e-con.rs-st{--padding-inline-start:20px;--padding-inline-end:20px}
+  .e-con.rs-hcard{--padding-inline-start:20px;--padding-inline-end:20px;--padding-block-end:48px}
+  .e-con.rs-hero{--min-height:620px}
+  .e-con.rs-hcta{--width:100%}
+  .rs-hcta>.elementor-widget{--width:100%}
+}
