@@ -1092,3 +1092,9 @@ header.elementor-location-header,.ehf-header header{background:#0A0907;color:#F6
 /* footer block spacing, measured off the reference */
 .rs-ft-top{margin-top:34px}
 .rs-pt + .rs-pt{margin-top:12px}
+
+/* footer: close the remaining block gaps against the reference's measured
+   positions (cols 797, legal bar 1182, sign-off 1292 from the footer top) */
+.rs-ft-cols{margin-top:65px}
+.rs-ft-bar{margin-top:34px}
+.rs-ft-sig{margin-top:64px}
