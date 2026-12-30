@@ -846,10 +846,10 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
   background:#FBEB1E;transform:scaleX(0);transform-origin:left;transition:transform .32s cubic-bezier(.2,.8,.2,1)}
 .rs-hdr-nav .menu-item a.hfe-menu-item:hover{color:#F6F1E7}
 .rs-hdr-nav .menu-item a.hfe-menu-item:hover::after{transform:scaleX(1)}
-.rs-hdr-cta .elementor-button{background:#FBEB1E;color:#0A0907;border:1px solid #FBEB1E;border-radius:999px;
-  min-height:46px;padding:0 20px;font-family:Archivo;font-weight:800;font-size:12px;letter-spacing:.18em;
-  text-transform:uppercase;white-space:nowrap}
-.rs-hdr-cta .elementor-button:hover{background:#F7E000;border-color:#F7E000;color:#0A0907}
+/* the live button carries the kit's pulsing dot, equaliser and sheen; the
+   reference renders it as a real element, so it is markup, not a button widget */
+.rs-hdr-cta .rs-live{flex:none;white-space:nowrap;min-height:46px;padding:0 20px;
+  background:#FBEB1E;border-color:#FBEB1E;color:#0A0907;font-size:12px}
 @media (max-width:980px){
   .e-con.e-flex.rs-hdr{--flex-wrap:wrap;--padding-inline-start:20px;--padding-inline-end:20px}
   .rs-hdr-logo img{width:150px;height:52px}
