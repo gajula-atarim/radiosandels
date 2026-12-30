@@ -853,7 +853,7 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
 .rs-ft-legal-s{color:#79736A;margin-top:3px}
 
 /* the intro's tuning dial is transiently wider than the viewport — clip it at the root */
-.rs-intro-host{overflow:clip;max-width:100vw}
+.rs-intro-host{position:relative;z-index:2000;height:0;max-width:100vw}
 .rs-intro,.rs-crt{overflow:hidden}
 
 /* ===== MISSING FROM THE SUPPLIED KIT =====
