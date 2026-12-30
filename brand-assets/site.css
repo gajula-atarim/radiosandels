@@ -1020,3 +1020,7 @@ footer.elementor-location-footer,.ehf-footer footer{background:#0C0A08;color:#F6
 .rs-hdr-nav a.hfe-menu-item{box-sizing:content-box}
 /* the UAE template wrapper sits outside .rs-hdr and must not leak theme defaults */
 header.elementor-location-header,.ehf-header header{background:#0A0907;color:#F6F1E7}
+
+/* Reach rows: the reference row's content box is 45px (border box 72). Elementor's
+   border-box plus a different inherited size lands it at 57, so pin the box. */
+.rs-gr{min-height:72px}
