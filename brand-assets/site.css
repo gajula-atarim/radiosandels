@@ -1101,3 +1101,11 @@ header.elementor-location-header,.ehf-header header{background:#0A0907;color:#F6
 /* the reference footer closes on 48px, not the generic section's 88px */
 .e-con.e-flex.rs-g[id="contact"]{--padding-block-end:48px}
 .rs-g[id="contact"]{padding-bottom:48px}
+
+/* ===== partner strip =====
+   The Rauhalahti asset is a pure-white reversed logo on transparent, so it is
+   invisible on the ivory tile. Inverted here so it reads like the others; a
+   dark-on-light original would be the proper fix. */
+.rs-pt-i img[src*="rauhalahti"]{filter:invert(1)}
+/* a touch more air between the two rows than the kit's 12px */
+.rs-pt + .rs-pt{margin-top:20px}
