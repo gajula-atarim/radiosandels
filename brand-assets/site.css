@@ -851,3 +851,7 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
   font-size:13px;color:#9B948A}
 .rs-ft-legal img{width:54px;height:auto;flex:none}
 .rs-ft-legal-s{color:#79736A;margin-top:3px}
+
+/* the intro's tuning dial is transiently wider than the viewport — clip it at the root */
+html,body{overflow-x:clip}
+.rs-intro-host,.rs-intro,.rs-crt{overflow:clip}
