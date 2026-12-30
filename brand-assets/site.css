@@ -952,3 +952,10 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
   --padding-inline-start:40px;--padding-inline-end:40px}
 @media (max-width:1100px){.e-con.e-flex.rs-st-grid{--padding-inline-start:28px;--padding-inline-end:28px}}
 @media (max-width:780px){.e-con.e-flex.rs-st-grid{--padding-inline-start:20px;--padding-inline-end:20px}}
+
+/* roster portrait: the reference sizes the 96px image content-box, so the 1px
+   hairline sits outside it; Elementor's global border-box shrinks it by 2px */
+.rs-ppl img{box-sizing:content-box}
+/* both voices tiles are links to the newsroom in the reference */
+.rs-tile{cursor:pointer}
+.rs-tile>a.e-con-link,.rs-tile>a.elementor-element-overlay{position:absolute;inset:0;z-index:4}
