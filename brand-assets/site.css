@@ -863,3 +863,14 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
    clear at 27%, and "SIGNAL LOCKED" (rsT2) lands at 46%. */
 @keyframes rsDial{0%,26%{opacity:0}30%,44%{opacity:1}48%,100%{opacity:0}}
 @media (prefers-reduced-motion: reduce){.rs-dial{animation:none;opacity:0}}
+
+/* ===== mobile: the UAE horizontal menu must scroll inside its column, not push the page ===== */
+.rs-hdr-c{min-width:0;max-width:100%;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;
+  scrollbar-width:none}
+.rs-hdr-c::-webkit-scrollbar{display:none}
+.rs-hdr-c .elementor-widget,.rs-hdr-c .elementor-widget-container,
+.rs-hdr-nav .hfe-nav-menu,.rs-hdr-nav nav{min-width:0;max-width:none}
+.rs-hdr-nav ul.hfe-nav-menu{display:flex;flex-wrap:nowrap;width:max-content}
+.rs-hdr-nav .hfe-nav-menu li{flex:none}
+/* belt and braces: nothing in the header or footer may widen the document */
+.rs-hdr,.rs-g[id="contact"]{max-width:100%}
