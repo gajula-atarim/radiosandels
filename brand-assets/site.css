@@ -849,7 +849,7 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
 .e-con.e-flex.rs-hdr-l{--width:auto;--flex-grow:0;--flex-shrink:0;--gap:0px;
   --padding-block-start:0px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:18px}
 .rs-hdr-l{border-right:1px solid #241F16}
-.rs-hdr-logo img{width:196px;height:68px;object-fit:contain;display:block}
+.rs-hdr-logo img{width:240px;height:86px;object-fit:contain;display:block}
 .e-con.e-flex.rs-hdr-c{--width:auto;--flex-grow:1;--flex-shrink:1;--gap:0px;min-width:0;
   --padding-block-start:0px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
 .e-con.e-flex.rs-hdr-r{--width:auto;--flex-grow:0;--flex-shrink:0;--gap:0px;
@@ -890,7 +890,7 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
 /* footer columns — values from the reference's inline styles */
 .rs-ft-col nav{display:flex;flex-direction:column;gap:11px}
 .rs-ft-col .rs-eyebrow{color:#FBEB1E;margin-bottom:16px}
-.rs-ft-logo{width:148px!important;height:44px!important;object-fit:contain;
+.rs-ft-logo{width:200px!important;height:62px!important;object-fit:contain;
   object-position:left center;display:block}
 .rs-ft-blurb{margin:18px 0 0;max-width:330px;font-size:14px;line-height:1.7;color:#79736A}
 .rs-ft-f{margin-top:22px;font-family:Anton;font-size:26px;color:#FBEB1E}
@@ -972,7 +972,7 @@ footer.elementor-location-footer,.ehf-footer footer{background:#0C0A08;color:#F6
 .rs-gnote{margin:20px 0 0;font-size:13px;line-height:1.6;color:#8A8276}
 
 /* footer logo: the reference sets it inline at 148x44 */
-.rs-ft-logo{width:148px!important;height:44px!important;object-fit:contain;
+.rs-ft-logo{width:200px!important;height:62px!important;object-fit:contain;
   object-position:left center;display:block;margin-bottom:18px}
 
 /* the kit's rail scrollbar is tuned for dark grounds; soften it on the ivory sections */
@@ -1122,3 +1122,14 @@ header.elementor-location-header,.ehf-header header{background:#0A0907;color:#F6
 
 @media (max-width:1100px){.rs-hero{min-height:clamp(540px,74vh,700px)}}
 @media (max-width:780px){.rs-hero{min-height:clamp(500px,72vh,660px)}}
+
+/* ===== sticky header =====
+   .rs-hdr is itself the <header>; the theme wraps it in its own <header>, and a
+   sticky element only travels inside its containing block, so the wrapper is
+   what has to stick. Every ancestor is overflow:visible, so this holds. */
+header:has(.rs-hdr){position:sticky;top:0;z-index:100}
+/* keep in-page nav from landing underneath the stuck header */
+:root{--rs-hdr-h:112px}
+#on-air,#week,#voices,#news,#advertise,#contact,#reach,#stats{scroll-margin-top:var(--rs-hdr-h)}
+@media (max-width:1100px){:root{--rs-hdr-h:104px}}
+@media (max-width:780px){:root{--rs-hdr-h:92px}}
