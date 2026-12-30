@@ -855,3 +855,11 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
 /* the intro's tuning dial is transiently wider than the viewport — clip it at the root */
 .rs-intro-host{overflow:clip;max-width:100vw}
 .rs-intro,.rs-crt{overflow:hidden}
+
+/* ===== MISSING FROM THE SUPPLIED KIT =====
+   css/radio-sandels.css sets `.rs-dial{opacity:0;animation:rsDial 6.6s ease forwards}`
+   but never defines @keyframes rsDial, so the frequency-tuning dial stayed invisible.
+   Reconstructed to sit in the sweep window: rsSweep runs 27%->46%, the colour bars
+   clear at 27%, and "SIGNAL LOCKED" (rsT2) lands at 46%. */
+@keyframes rsDial{0%,26%{opacity:0}30%,44%{opacity:1}48%,100%{opacity:0}}
+@media (prefers-reduced-motion: reduce){.rs-dial{animation:none;opacity:0}}
