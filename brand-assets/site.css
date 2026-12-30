@@ -577,9 +577,9 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
 .rs-gcol{flex:1 1 420px;min-width:0;padding:0;gap:0}
 .rs-gcol-side{flex:1 1 320px}
 /* the kit sizes .gr-f / .gr-t / .gr-c / .gr-b; nothing to add here */
-.rs-gnet .gn-f{font-family:Anton;font-size:26px;color:#FBEB1E;display:block}
-.rs-gnet .gn-w{margin-top:4px;font-size:12px;font-weight:800;letter-spacing:.16em;color:#F6F1E7;display:block}
-.rs-gnet .gn-b{font-size:13px;line-height:1.5;color:#9B948A;max-width:320px;display:block}
+.rs-gnet .gn-f{font-family:Anton;font-size:26px;color:#FBEB1E}
+.rs-gnet .gn-w{margin-top:4px;font-size:12px;font-weight:800;letter-spacing:.16em;color:#F6F1E7}
+.rs-gnet .gn-b{font-size:13px;line-height:1.5;color:#9B948A;max-width:320px}
 .rs-gnet:hover{border-color:#FBEB1E;transform:translateY(-3px)}
 
 /* -- the week -- */
