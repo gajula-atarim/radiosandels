@@ -586,7 +586,7 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
 /* day tabs: the design uses an ink fill for the active day and an outlined
    pill for the rest. Elementor's own tab colours must be overridden on both. */
 .rs-wk-tabs{margin-top:34px}
-.rs-wk-tabs .e-n-tabs-heading{display:flex;flex-wrap:wrap;gap:10px;margin-top:0}
+.rs-wk-tabs .e-n-tabs-heading{display:flex;flex-wrap:wrap;gap:10px;margin-top:0;justify-content:flex-start!important;align-items:flex-start}
 .rs-wk-tabs .e-n-tab-title{font-family:Archivo!important;font-weight:800!important;font-size:13px!important;
   letter-spacing:.18em!important;text-transform:uppercase;border-radius:999px!important;
   min-height:54px;padding:0 30px!important;border:1px solid rgba(10,9,7,.3)!important;
