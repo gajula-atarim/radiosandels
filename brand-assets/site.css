@@ -874,3 +874,9 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
 .rs-hdr-nav .hfe-nav-menu li{flex:none}
 /* belt and braces: nothing in the header or footer may widen the document */
 .rs-hdr,.rs-g[id="contact"]{max-width:100%}
+
+/* ===== tap targets: the kit specifies min-height 44px; footer/inline links were inline ===== */
+@media (max-width:900px){
+  .rs-fl,.rs-ft-links a,.rs-ppl .rs-ln{min-height:44px;display:flex;align-items:center}
+  .rs-tb-p a{min-height:44px;display:inline-flex;align-items:center}
+}
