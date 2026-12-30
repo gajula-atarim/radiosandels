@@ -1088,3 +1088,7 @@ header.elementor-location-header,.ehf-header header{background:#0A0907;color:#F6
 /* the theme gives tables a bottom margin; the reference has none */
 .rs-tb{margin-bottom:0}
 .rs-who .elementor-widget:last-child{margin-bottom:0}
+
+/* footer block spacing, measured off the reference */
+.rs-ft-top{margin-top:34px}
+.rs-pt + .rs-pt{margin-top:12px}
