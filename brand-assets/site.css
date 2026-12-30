@@ -1128,6 +1128,9 @@ header.elementor-location-header,.ehf-header header{background:#0A0907;color:#F6
    sticky element only travels inside its containing block, so the wrapper is
    what has to stick. Every ancestor is overflow:visible, so this holds. */
 header:has(.rs-hdr){position:sticky;top:0;z-index:100}
+/* UAE ships .ehf-header #masthead{position:relative}, an ID selector that
+   outranks the rule above, so match its specificity */
+.ehf-header #masthead:has(.rs-hdr){position:sticky;top:0;z-index:100}
 /* keep in-page nav from landing underneath the stuck header */
 :root{--rs-hdr-h:112px}
 #on-air,#week,#voices,#news,#advertise,#contact,#reach,#stats{scroll-margin-top:var(--rs-hdr-h)}
