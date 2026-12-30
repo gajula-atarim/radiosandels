@@ -868,14 +868,15 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
 /* ===== UAE footer ===== */
 .e-con.e-flex.rs-ft-top{--flex-direction:row;--flex-wrap:wrap;--align-items:flex-start;--width:100%;
   --gap:34px;--row-gap:34px;--column-gap:34px;
-  --padding-block-start:30px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
+  --padding-block-start:34px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
 .e-con.e-flex.rs-ft-cl{--width:auto;--flex-grow:999;--flex-shrink:1;--flex-basis:460px;--gap:22px;
   --padding-block-start:0px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
 .e-con.e-flex.rs-ft-cr{--width:auto;--flex-grow:1;--flex-shrink:1;--flex-basis:280px;--gap:0px;
   --padding-block-start:0px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
 .rs-ft-p{margin:0;font-size:17px;line-height:1.62;color:#C9C0B2;max-width:560px}
 .rs-ft-ad{font-style:normal;font-size:15px;line-height:1.7;color:#C9C0B2}
-.rs-ft-pt-h{margin-top:56px}
+/* the reference's partners heading is grey, not yellow, and spaced 46/8 */
+.rs-ft-pt-h{margin-top:46px;margin-bottom:8px;color:#79736A!important}
 /* footer columns — values from the reference's inline styles */
 .rs-ft-col nav{display:flex;flex-direction:column;gap:11px}
 .rs-ft-col .rs-eyebrow{color:#FBEB1E;margin-bottom:16px}
@@ -1083,3 +1084,7 @@ header.elementor-location-header,.ehf-header header{background:#0A0907;color:#F6
    need a gap set it explicitly via .e-con.e-flex.<class> (0,3,0) and still win. */
 .rs-g .e-con,.rs-st .e-con,.rs-hero .e-con,.rs-hdr .e-con{
   --gap:0px;--row-gap:0px;--column-gap:0px}
+
+/* the theme gives tables a bottom margin; the reference has none */
+.rs-tb{margin-bottom:0}
+.rs-who .elementor-widget:last-child{margin-bottom:0}
