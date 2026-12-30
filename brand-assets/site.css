@@ -1100,3 +1100,4 @@ header.elementor-location-header,.ehf-header header{background:#0A0907;color:#F6
 .rs-ft-sig{margin-top:64px}
 /* the reference footer closes on 48px, not the generic section's 88px */
 .e-con.e-flex.rs-g[id="contact"]{--padding-block-end:48px}
+.rs-g[id="contact"]{padding-bottom:48px}
