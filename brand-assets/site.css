@@ -512,7 +512,11 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
 
 /* -- headings -- */
 .rs-h-section .elementor-heading-title,.rs-h-section{font-size:clamp(38px,6.67vw,96px)}
-.rs-hh .elementor-heading-title,.rs-hh{font-size:clamp(40px,8.05vw,116px);line-height:.84}
+/* hero headline — option C: Anton with relaxed tracking and leading, second
+   line in brand yellow. Sized so the CTAs clear the fold on a laptop. */
+.rs-hh .elementor-heading-title,.rs-hh{font-size:clamp(34px,6.2vw,92px);
+  line-height:.98;letter-spacing:.008em}
+.rs-hh .rs-hh-2{color:#FBEB1E}
 .rs-h .elementor-heading-title{font-family:Anton,'Arial Narrow',sans-serif;font-weight:400;
   text-transform:uppercase;letter-spacing:-.018em;line-height:.88;margin:0;color:inherit;font-size:inherit}
 .rs-h-light .elementor-heading-title{color:#F6F1E7}
@@ -543,7 +547,11 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
 .rs-hradio img{width:100%;height:auto;display:block}
 /* the two inline styles carried by the reference markup */
 .rs-hlive{font-size:14px}
-.rs-hh .elementor-heading-title,.rs-hh{font-size:clamp(40px,8.05vw,116px);line-height:.84}
+/* hero headline — option C: Anton with relaxed tracking and leading, second
+   line in brand yellow. Sized so the CTAs clear the fold on a laptop. */
+.rs-hh .elementor-heading-title,.rs-hh{font-size:clamp(34px,6.2vw,92px);
+  line-height:.98;letter-spacing:.008em}
+.rs-hh .rs-hh-2{color:#FBEB1E}
 .rs-hh .elementor-heading-title{color:#F6F1E7}
 /* the kit styles the CTA anchors directly; Elementor nests an <a> inside the widget,
    so the kit's rules are remapped onto .elementor-button at the same values */
@@ -732,7 +740,7 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
    custom properties. Single-class rules lose to it, so every container layout
    override below is written as `.e-con.<class>` and sets Elementor's own variables. */
 
-.e-con.e-flex.rs-hero{--justify-content:flex-end;--gap:0px;--row-gap:0px;--column-gap:0px;--min-height:840px;
+.e-con.e-flex.rs-hero{--justify-content:flex-end;--gap:0px;--row-gap:0px;--column-gap:0px;--min-height:clamp(540px,72vh,740px);
   --padding-block-start:0px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
 .e-con.e-flex.rs-hp{--gap:0px;--row-gap:0px;--column-gap:0px;--width:100%;
   --padding-block-start:0px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
@@ -741,7 +749,7 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
 .e-con.e-flex.rs-sf{--width:20%;--flex-grow:0;--flex-shrink:0;--flex-basis:20%;--gap:0px;--row-gap:0px;--column-gap:0px;
   --padding-block-start:0px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
 .e-con.e-flex.rs-hcard{--width:100%;--gap:0px;--row-gap:0px;--column-gap:0px;
-  --padding-block-start:0px;--padding-block-end:68px;--padding-inline-start:40px;--padding-inline-end:40px}
+  --padding-block-start:0px;--padding-block-end:52px;--padding-inline-start:40px;--padding-inline-end:40px}
 .e-con.e-flex.rs-hpn-in{--width:100%;--gap:0px;--row-gap:0px;--column-gap:0px;max-width:1280px;
   --padding-block-start:0px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
 .e-con.e-flex.rs-hcta{--flex-direction:row;--flex-wrap:wrap;--align-items:center;--width:auto;
@@ -806,13 +814,13 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
 @media (max-width:1100px){
   .e-con.e-flex.rs-g{--padding-block-start:72px;--padding-block-end:72px;--padding-inline-start:28px;--padding-inline-end:28px}
   
-  .e-con.e-flex.rs-hero{--min-height:680px}
+  .e-con.e-flex.rs-hero{--min-height:clamp(500px,70vh,640px)}
 }
 @media (max-width:780px){
   .e-con.e-flex.rs-g{--padding-block-start:56px;--padding-block-end:56px;--padding-inline-start:20px;--padding-inline-end:20px}
   
   .e-con.e-flex.rs-hcard{--padding-inline-start:20px;--padding-inline-end:20px;--padding-block-end:48px}
-  .e-con.e-flex.rs-hero{--min-height:620px}
+  .e-con.e-flex.rs-hero{--min-height:clamp(460px,68vh,600px)}
   .e-con.e-flex.rs-hcta{--width:100%}
   .rs-hcta>.elementor-widget{--width:100%}
 }
