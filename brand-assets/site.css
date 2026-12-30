@@ -900,3 +900,10 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
 /* the four filmstrip progress dots (.rs-hd) sit in a wrapper widget under Elementor */
 .rs-hd-w{position:static;margin:0}
 .rs-hd-w .elementor-widget-container{position:static}
+
+/* The kit targets .rs-hbtn / .rs-hlink as the anchor itself. Under Elementor those
+   classes land on the widget WRAPPER, so the kit paints the wrapper and the remap
+   paints the inner <a> — two pills. Neutralise the wrapper; the button keeps the look. */
+.rs-hcta .rs-hbtn,.rs-hcta .rs-hlink{background:none;border:0;border-radius:0;padding:0;
+  min-height:0;width:auto;display:inline-flex;box-shadow:none;transform:none}
+.rs-hcta .rs-hbtn:hover,.rs-hcta .rs-hlink:hover{background:none;box-shadow:none;transform:none}
