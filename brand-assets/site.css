@@ -1132,7 +1132,14 @@ header:has(.rs-hdr){position:sticky;top:0;z-index:100}
    outranks the rule above, so match its specificity */
 .ehf-header #masthead:has(.rs-hdr){position:sticky;top:0;z-index:100}
 /* keep in-page nav from landing underneath the stuck header */
-:root{--rs-hdr-h:112px}
+:root{--rs-hdr-h:130px}
 #on-air,#week,#voices,#news,#advertise,#contact,#reach,#stats{scroll-margin-top:var(--rs-hdr-h)}
-@media (max-width:1100px){:root{--rs-hdr-h:104px}}
-@media (max-width:780px){:root{--rs-hdr-h:92px}}
+@media (max-width:1100px){:root{--rs-hdr-h:158px}}
+@media (max-width:780px){:root{--rs-hdr-h:170px}}
+/* On a narrow phone the logo and the Listen-live pill are a few px too wide to
+   share a row, which pushed the sticky bar to three rows (210px). Tighten the
+   pill rather than shrink the logo. */
+@media (max-width:480px){
+  .rs-hdr-cta .rs-live{padding:0 12px;font-size:12px;letter-spacing:.1em}
+  .e-con.e-flex.rs-hdr{--row-gap:12px;--padding-block-start:10px;--padding-block-end:10px}
+}
