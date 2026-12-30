@@ -633,20 +633,27 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
 .rs-ppl-j{display:block;margin-top:5px;font-size:12px;color:#79736A}
 .rs-ppl .rs-ln{display:block;margin-top:5px;font-size:12px;color:#79736A;text-decoration:none}
 
-/* -- news -- */
-.rs-nc{background:#0A0907;color:#F6F1E7;text-decoration:none;border:1px solid #241F16}
-.rs-nc-tag{font-family:Archivo;font-weight:800;font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:#FBEB1E}
-.rs-nc-date{font-size:12px;color:#8A8276}
-.rs-nc-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
-.rs-nc-s{margin:0;font-size:14px;line-height:1.55;color:#9B948A}
-.rs-nc-f{margin-top:auto;font-family:Archivo;font-weight:800;font-size:11px;letter-spacing:.22em;
-  text-transform:uppercase;color:#FBEB1E}
-.rs-nc-n{position:absolute;right:18px;bottom:14px;font-family:Anton;font-size:30px;color:rgba(251,235,30,.22)}
-.rs-nc:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(10,9,7,.22);border-color:#FBEB1E}
-.rs-nc-trip{background:#FBEB1E;color:#0A0907;border-color:#FBEB1E}
-.rs-nc-trip .rs-nc-tag,.rs-nc-trip .rs-nc-f{color:#0A0907}
-.rs-news-cta{margin-top:30px;padding:0;align-items:flex-start}
-.rs-ghost-d .elementor-button{background:transparent;border:1px solid rgba(10,9,7,.35);color:#0A0907;
+/* -- news --
+   The kit sizes and positions every part of .rs-nc; the reference supplies only
+   colours inline. Reproduce exactly those, and nothing else. */
+.rs-nc{background:#0A0907;color:#F6F1E7;text-decoration:none}
+.rs-nc .rs-nc-tag{color:#FBEB1E;border-color:#FBEB1E}
+.rs-nc .rs-nc-date{color:#9B948A}
+.rs-nc .rs-nc-s{color:#9B948A}
+.rs-nc .rs-nc-f{border-color:rgba(246,241,231,.16);color:#FBEB1E}
+.rs-nc .rs-nc-n{color:rgba(251,235,30,.07)}
+.rs-nc:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(10,9,7,.22)}
+/* the listener-trips card is a plain article in the reference, not an .rs-nc */
+.rs-trip{background:#FBEB1E;color:#0A0907;border-radius:20px;padding:26px 26px 22px;
+  display:flex;flex-direction:column;gap:14px;min-height:0;text-decoration:none}
+.rs-trip-k{font-size:12px;letter-spacing:.14em}
+.rs-trip-h{font-size:22px;font-weight:700;line-height:1.25}
+.rs-trip-f{margin-top:auto}
+.rs-trip-f .rs-pill{background:#0A0907;color:#FBEB1E;min-height:46px;padding:0 22px;font-size:12px}
+.rs-trip-f .rs-pill:hover{background:#241F16;color:#FDF48A}
+.rs-news-rail{margin-top:36px}
+.rs-news-cta{margin-top:34px;padding:0;align-items:flex-start}
+.rs-ghost-d .elementor-button{background:transparent;border:1px solid rgba(10,9,7,.3);color:#0A0907;
   border-radius:999px;min-height:54px;padding:0 30px;font-family:Archivo;font-weight:800;
   font-size:13px;letter-spacing:.18em;text-transform:uppercase}
 .rs-ghost-d .elementor-button:hover{background:#0A0907;color:#F6F1E7;border-color:#0A0907}
