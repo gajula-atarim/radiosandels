@@ -525,32 +525,43 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
 .rs-lead{margin:34px 0 0;max-width:660px;font-size:19px;line-height:1.6;color:#4A443A}
 .rs-lead-light{color:#C9C0B2;max-width:520px}
 
-/* -- hero -- */
-.rs-hero{padding:0;display:flex;align-items:flex-end}
-.rs-hero .rs-hp{z-index:0}
-.rs-hp,.rs-hp .e-con-inner{padding:0;gap:0}
+/* -- hero --
+   The kit already styles every hero part correctly. Only two things belong here:
+   Elementor plumbing, and the two inline overrides the reference markup carried. */
+.rs-hero{padding:0;color:#F6F1E7;line-height:normal}
+.rs-hero .elementor-widget{margin:0}
+.rs-hp{padding:0;gap:0;z-index:0}
 .rs-strip{animation-delay:6.6s;gap:0;padding:0;flex-wrap:nowrap}
-.rs-sf{flex:0 0 20%!important;width:20%!important;padding:0;gap:0}
+.rs-sf{padding:0;gap:0}
 .rs-sf .elementor-widget,.rs-sf .elementor-widget-container{height:100%;width:100%;margin:0}
 .rs-sf img{width:100%;height:100%;object-fit:cover;display:block}
 .rs-hero::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
   background:linear-gradient(to top,rgba(7,6,10,.96) 18%,rgba(7,6,10,.62) 48%,rgba(7,6,10,.20) 78%)}
 .rs-hcard{z-index:3}
-.rs-hpn-in{padding:0;gap:0;max-width:980px}
-.rs-hlive{display:inline-flex;align-items:center;gap:10px;font-family:Archivo;font-weight:800;
-  font-size:14px;letter-spacing:.2em;text-transform:uppercase;color:#FBEB1E;margin-bottom:18px}
-.rs-hlive i{width:10px;height:10px;border-radius:50%;background:#D11119;display:inline-block}
-.rs-hbody{margin:22px 0 0;max-width:620px;font-size:19px;line-height:1.6;color:#C9C0B2}
-.rs-hcta{margin-top:30px;gap:14px;padding:0;flex-direction:row;flex-wrap:wrap;align-items:center;width:auto}
-.rs-hcta .elementor-widget{width:auto}
-.rs-hbtn .elementor-button{background:#FBEB1E;color:#0A0907;border-radius:999px;min-height:54px;
-  padding:0 30px;font-family:Archivo;font-weight:800;font-size:13px;letter-spacing:.18em;text-transform:uppercase}
-.rs-hbtn .elementor-button:hover{background:#F7E000;color:#0A0907}
-.rs-hlink .elementor-button{background:transparent;border:1px solid #3A3226;color:#F6F1E7;border-radius:999px;
-  min-height:54px;padding:0 30px;font-family:Archivo;font-weight:800;font-size:13px;letter-spacing:.18em;text-transform:uppercase}
-.rs-hlink .elementor-button:hover{background:#FBEB1E;border-color:#FBEB1E;color:#0A0907}
-.rs-hradio{position:absolute;right:4%;bottom:16%;z-index:2;width:min(300px,24vw);pointer-events:none}
-.rs-hradio .elementor-widget-container{margin:0}
+/* the reference puts .rs-hradio on the <img>; under Elementor it lands on the widget */
+.rs-hradio .elementor-widget-container{margin:0;line-height:0}
+.rs-hradio img{width:100%;height:auto;display:block}
+/* the two inline styles carried by the reference markup */
+.rs-hlive{font-size:14px}
+.rs-hh .elementor-heading-title,.rs-hh{font-size:clamp(40px,8.05vw,116px);line-height:.84}
+.rs-hh .elementor-heading-title{color:#F6F1E7}
+/* the kit styles the CTA anchors directly; Elementor nests an <a> inside the widget,
+   so the kit's rules are remapped onto .elementor-button at the same values */
+.rs-hbtn .elementor-button{display:inline-flex;align-items:center;gap:11px;min-height:54px;
+  padding:0 32px;border:0;border-radius:999px;background:#FBEB1E;color:#0A0907;font-family:Archivo;
+  font-size:14px;font-weight:700;letter-spacing:normal;text-transform:none;text-decoration:none;
+  transition:transform .4s cubic-bezier(.2,.8,.2,1),box-shadow .4s}
+/* the play triangle the reference draws as an inline <svg> */
+.rs-hbtn .elementor-button-text::before{content:"";display:inline-block;vertical-align:middle;
+  margin-right:11px;width:0;height:0;border-left:13px solid #0A0907;
+  border-top:7.5px solid transparent;border-bottom:7.5px solid transparent}
+.rs-hbtn .elementor-button:hover{background:#F7E000;color:#0A0907;transform:translateY(-3px);
+  box-shadow:0 14px 26px rgba(251,235,30,.5)}
+.rs-hlink .elementor-button{min-height:44px;display:inline-flex;align-items:center;padding:0;
+  background:none;border:0;border-bottom:1px solid rgba(246,241,231,.4);border-radius:0;
+  font-family:Archivo;font-size:14px;font-weight:700;letter-spacing:normal;text-transform:none;
+  color:#F6F1E7;text-decoration:none}
+.rs-hlink .elementor-button:hover{color:#FBEB1E;border-bottom-color:#FBEB1E;background:none;box-shadow:none}
 
 /* -- stat strip -- */
 .rs-st{background:#0A0907;padding:0 40px 30px;border-bottom:1px solid #1A1711}
@@ -708,10 +719,10 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
   --padding-block-start:0px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
 .e-con.e-flex.rs-hcard{--width:100%;--gap:0px;--row-gap:0px;--column-gap:0px;
   --padding-block-start:0px;--padding-block-end:68px;--padding-inline-start:40px;--padding-inline-end:40px}
-.e-con.e-flex.rs-hpn-in{--width:100%;--gap:0px;--row-gap:0px;--column-gap:0px;
+.e-con.e-flex.rs-hpn-in{--width:100%;--gap:0px;--row-gap:0px;--column-gap:0px;max-width:1280px;
   --padding-block-start:0px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
 .e-con.e-flex.rs-hcta{--flex-direction:row;--flex-wrap:wrap;--align-items:center;--width:auto;
-  --gap:14px;--row-gap:14px;--column-gap:14px;
+  --gap:22px;--row-gap:22px;--column-gap:22px;--margin-block-start:26px;
   --padding-block-start:0px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
 .rs-hcta>.elementor-widget{--width:auto}
 
@@ -885,3 +896,7 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
 
 /* Skip intro: dismiss the overlay immediately */
 .rs-intro.rs-intro-skipped{opacity:0!important;visibility:hidden!important;animation:none!important}
+
+/* the four filmstrip progress dots (.rs-hd) sit in a wrapper widget under Elementor */
+.rs-hd-w{position:static;margin:0}
+.rs-hd-w .elementor-widget-container{position:static}
