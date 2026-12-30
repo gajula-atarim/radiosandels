@@ -658,24 +658,30 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
   font-size:13px;letter-spacing:.18em;text-transform:uppercase}
 .rs-ghost-d .elementor-button:hover{background:#0A0907;color:#F6F1E7;border-color:#0A0907}
 
-/* -- advertise -- */
-.rs-adshot{padding:0;gap:0;border-radius:20px;overflow:clip}
-.rs-adshot img{width:100%;display:block;aspect-ratio:16/8;object-fit:cover}
-.rs-adcap{margin:0;padding:14px 18px;font-size:13px;color:#8A8276;background:#0A0907}
-.rs-ad-row{margin-top:40px;gap:34px;padding:0;align-items:center}
-.rs-ad-c{flex:1 1 420px;min-width:0;padding:0;gap:22px;align-items:flex-start}
-.rs-ad-i{flex:1 1 300px;min-width:0;padding:0}
-.rs-ad-i img{width:100%;border-radius:16px;display:block}
-.rs-solid .elementor-button{background:#FBEB1E;color:#0A0907;border-radius:999px;min-height:54px;
-  padding:0 30px;font-family:Archivo;font-weight:800;font-size:13px;letter-spacing:.18em;text-transform:uppercase}
-.rs-solid .elementor-button:hover{background:#F7E000;box-shadow:0 10px 24px rgba(251,235,30,.40)}
-.rs-step{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:30px;margin-top:48px}
+/* -- advertise --
+   Values taken verbatim from the reference's inline styles. */
+.rs-adshot{padding:0;gap:0}
+.rs-adcap{margin-top:12px;font-family:Archivo;font-size:11px;font-weight:800;
+  letter-spacing:.2em;text-transform:uppercase;color:#9B948A}
+.rs-ad-row{margin-top:34px;gap:34px;padding:0;align-items:center;max-width:1180px}
+.rs-ad-c{padding:0;align-items:flex-start}
+.rs-lead-ad{margin:0;max-width:none;font-size:21px;line-height:1.55;color:#F6F1E7}
+.rs-ad-c .elementor-widget-button{margin-top:26px}
+.rs-ad-i{padding:0}
+.rs-ad-i img{width:100%;height:auto;max-width:400px;display:block;object-fit:contain;
+  background:#F6F1E7;border-radius:20px;padding:16px;box-sizing:border-box}
+.rs-solid .elementor-button{background:#FBEB1E;color:#0A0907;border:1px solid #FBEB1E;
+  border-radius:999px;min-height:54px;padding:0 30px;font-family:Archivo;font-weight:800;
+  font-size:13px;letter-spacing:.18em;text-transform:uppercase}
+.rs-solid .elementor-button:hover{background:#F7E000;border-color:#F7E000;color:#0A0907;
+  box-shadow:0 10px 24px rgba(251,235,30,.40)}
 .rs-step-h{font-size:19px;font-weight:700;color:#F6F1E7;margin-bottom:8px}
 .rs-step-b{margin:0;font-size:15px;line-height:1.6;color:#9B948A}
 .rs-who{padding-left:0;padding-right:0;gap:0}
 .rs-who-p{margin:10px 0 0;font-size:15px;color:#9B948A}
 .rs-tb th,.rs-tb td{padding:14px 12px;border-bottom:1px solid #241F16;font-size:15px;vertical-align:middle}
-.rs-tb th{color:#FBEB1E;font-family:Archivo;font-weight:800;font-size:11px;letter-spacing:.2em;text-transform:uppercase;white-space:nowrap}
+.rs-tb th{color:#FBEB1E;font-family:Archivo;font-weight:800;font-size:11px;letter-spacing:.2em;
+  text-transform:uppercase;white-space:nowrap}
 .rs-tb-n{font-weight:700;color:#F6F1E7}
 .rs-tb-r{color:#9B948A}
 .rs-tb-p a{color:#FBEB1E;text-decoration:none;white-space:nowrap}
@@ -773,10 +779,10 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
 .e-con.e-flex.rs-ad-row{--flex-direction:row;--flex-wrap:wrap;--align-items:center;--width:100%;
   --gap:34px;--row-gap:34px;--column-gap:34px;
   --padding-block-start:0px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
-.e-con.e-flex.rs-ad-c{--width:auto;--flex-grow:1;--flex-shrink:1;--flex-basis:420px;--align-items:flex-start;
+.e-con.e-flex.rs-ad-c{--width:auto;--flex-grow:999;--flex-shrink:1;--flex-basis:460px;--align-items:flex-start;
   --gap:22px;--row-gap:22px;--column-gap:22px;
   --padding-block-start:0px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
-.e-con.e-flex.rs-ad-i{--width:auto;--flex-grow:1;--flex-shrink:1;--flex-basis:300px;
+.e-con.e-flex.rs-ad-i{--width:auto;--flex-grow:1;--flex-shrink:1;--flex-basis:280px;max-width:400px;
   --padding-block-start:0px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
 .e-con.e-flex.rs-who{--width:100%;--gap:0px;--row-gap:0px;--column-gap:0px;
   --padding-block-start:32px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
