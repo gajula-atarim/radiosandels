@@ -614,7 +614,8 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
 .rs-tile-lg img{aspect-ratio:16/10}
 .rs-tile-sm img{height:100%;min-height:300px}
 .rs-tile .elementor-widget-image{margin:0}
-.rs-tile .elementor-widget-text-editor{position:absolute;left:0;right:0;bottom:0;z-index:2;margin:0}
+.rs-tile .rs-tile-cap{position:absolute;left:0;right:0;bottom:0;z-index:2;margin:0}
+.rs-tile .rs-tile-hit{position:static;margin:0}
 .rs-tile::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
   background:linear-gradient(to top,rgba(7,6,10,.97) 22%,rgba(7,6,10,.55) 52%,rgba(7,6,10,.08) 80%)}
 .rs-tile-c{padding:34px}
@@ -958,6 +959,6 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
 .rs-ppl img{box-sizing:content-box}
 /* both voices tiles are links to the newsroom in the reference */
 .rs-tile{cursor:pointer}
-.rs-tile>a.e-con-link,.rs-tile>a.elementor-element-overlay{position:absolute;inset:0;z-index:4}
+
 .rs-tile-link{position:absolute;inset:0;z-index:5;display:block;text-indent:-9999px;overflow:hidden}
 .rs-tile-link:focus-visible{outline:2px solid #FBEB1E;outline-offset:-4px}
