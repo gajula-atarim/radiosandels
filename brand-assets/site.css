@@ -1065,3 +1065,15 @@ header.elementor-location-header,.ehf-header header{background:#0A0907;color:#F6
 .rs-tb tr{border-bottom:1px solid #1A1711}
 .rs-tb tr:last-child{border-bottom:0}
 .rs-tb tr:hover td,.rs-tb tr:hover th{background:#100D09}
+
+/* ===== section height reconciliation (measured against the reference) ===== */
+/* 1. Elementor's default 20px container gap was adding a gap between the
+      watermark/deco widget and the section's inner block. The reference has none. */
+.e-con.e-flex.rs-g,.e-con.e-flex.rs-st{--gap:0px;--row-gap:0px;--column-gap:0px}
+/* 2. the watermark and stat-strip deco widgets are absolutely positioned content;
+      their static wrappers must take no space */
+.rs-g>.elementor-widget-text-editor:has(.rs-wm),.rs-st-deco{height:0;line-height:0}
+.rs-g>.elementor-widget-text-editor:has(.rs-wm)>*{line-height:normal}
+/* 3. the roster header puts the eyebrow inline, so it must not carry the
+      block eyebrow's 22px bottom margin */
+.rs-roster-h .rs-eyebrow{margin-bottom:0}
