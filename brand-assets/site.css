@@ -576,9 +576,7 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
 .rs-geo{margin-top:40px;gap:34px;padding:0;align-items:flex-start}
 .rs-gcol{flex:1 1 420px;min-width:0;padding:0;gap:0}
 .rs-gcol-side{flex:1 1 320px}
-.rs-gr .gr-f{font-family:Anton;font-size:26px;color:#0A0907;min-width:86px}
-.rs-gr .gr-c{font-size:15px;font-weight:700;color:#4A443A}
-.rs-gr:hover{background:rgba(251,235,30,.22)}
+/* the kit sizes .gr-f / .gr-t / .gr-c / .gr-b; nothing to add here */
 .rs-gnet .gn-f{font-family:Anton;font-size:26px;color:#FBEB1E;display:block}
 .rs-gnet .gn-w{margin-top:4px;font-size:12px;font-weight:800;letter-spacing:.16em;color:#F6F1E7;display:block}
 .rs-gnet .gn-b{font-size:13px;line-height:1.5;color:#9B948A;max-width:320px;display:block}
