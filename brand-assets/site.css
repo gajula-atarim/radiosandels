@@ -1077,3 +1077,9 @@ header.elementor-location-header,.ehf-header header{background:#0A0907;color:#F6
 /* 3. the roster header puts the eyebrow inline, so it must not carry the
       block eyebrow's 22px bottom margin */
 .rs-roster-h .rs-eyebrow{margin-bottom:0}
+
+/* The kit spaces every block with margins, never flex gaps. Make gap:0 the
+   default for containers inside the page sections; the handful that genuinely
+   need a gap set it explicitly via .e-con.e-flex.<class> (0,3,0) and still win. */
+.rs-g .e-con,.rs-st .e-con,.rs-hero .e-con,.rs-hdr .e-con{
+  --gap:0px;--row-gap:0px;--column-gap:0px}
