@@ -1026,3 +1026,13 @@ header.elementor-location-header,.ehf-header header{background:#0A0907;color:#F6
 .rs-gr{min-height:72px}
 /* the reference spaces the side column with its own margins, not widget gaps */
 .rs-gside .elementor-widget{margin:0}
+
+/* Map and side column must share the grid row height: let the side column set it
+   and have the map's SVG fill the box rather than dictate its own aspect. */
+.rs-geo{align-items:stretch}
+.e-con.e-flex.rs-gmap{--align-self:stretch}
+.rs-gmap{align-self:stretch;min-height:420px}
+.rs-gmap>.elementor-widget-html{position:absolute;inset:14px;margin:0}
+.rs-gmap>.elementor-widget-html>.elementor-widget-container{height:100%}
+.rs-gmap svg{width:100%;height:100%;max-height:none;display:block}
+@media (max-width:980px){.rs-gmap{min-height:520px}}
