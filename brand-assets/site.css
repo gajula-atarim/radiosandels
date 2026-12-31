@@ -515,7 +515,7 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
 /* hero headline — option C: Anton with relaxed tracking and leading, second
    line in brand yellow. Sized so the CTAs clear the fold on a laptop. */
 .rs-hh .elementor-heading-title,.rs-hh{font-size:clamp(30px,5.2vw,76px);
-  line-height:1.1;letter-spacing:.008em}
+  line-height:1.22;letter-spacing:.008em}
 .rs-hh .rs-hh-2{color:#FBEB1E}
 .rs-h .elementor-heading-title{font-family:Anton,'Arial Narrow',sans-serif;font-weight:400;
   text-transform:uppercase;letter-spacing:-.018em;line-height:.88;margin:0;color:inherit;font-size:inherit}
@@ -552,7 +552,7 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
 /* hero headline — option C: Anton with relaxed tracking and leading, second
    line in brand yellow. Sized so the CTAs clear the fold on a laptop. */
 .rs-hh .elementor-heading-title,.rs-hh{font-size:clamp(30px,5.2vw,76px);
-  line-height:1.1;letter-spacing:.008em}
+  line-height:1.22;letter-spacing:.008em}
 .rs-hh .rs-hh-2{color:#FBEB1E}
 .rs-hh .elementor-heading-title{color:#F6F1E7}
 /* the kit styles the CTA anchors directly; Elementor nests an <a> inside the widget,
