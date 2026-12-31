@@ -1335,3 +1335,15 @@ header:has(.rs-hdr){position:sticky;top:0;z-index:100}
 @media (max-width:1024px){#masthead{min-height:96px}}
 @media (max-width:440px){#masthead{min-height:84px}}
 @media (max-width:380px){#masthead{min-height:78px}}
+
+/* ===== stats: 2 x 2 on phones =====
+   The tiles use flex-basis:170px, which at 350px of content leaves room for
+   one per row (170 + 22 gap + 170 = 362), so they stacked 1 x 4. */
+@media (max-width:780px){
+  .e-con.e-flex.rs-st-grid{--gap:16px;--row-gap:20px;--column-gap:16px}
+  .e-con.e-flex.rs-stat{--flex-basis:calc(50% - 8px);--width:calc(50% - 8px);
+    --flex-grow:0;--flex-shrink:0}
+  .rs-stat{min-width:0}
+  .rs-stat .rs-num{font-size:clamp(30px,9vw,40px)}
+  .rs-stat-l{font-size:11px;letter-spacing:.1em}
+}
