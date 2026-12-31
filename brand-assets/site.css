@@ -1199,25 +1199,44 @@ header:has(.rs-hdr){position:sticky;top:0;z-index:100}
 }
 
 /* ===== mobile header: one row, hamburger at the right edge =====
-   UAE swaps the nav for a 40px toggle at 834px and below, but .rs-hdr-c was
-   still claiming a full-width line, so a 40px button occupied a whole row and
-   the bar ran to two rows. Put logo / Listen live / toggle on one line, with
-   the toggle pinned to the right end. */
-@media (max-width:780px){
+   UAE swaps the nav for a 40px toggle at 1024px and below. The nav column was
+   claiming a full-width line (a 40px button owning a whole row), and the open
+   menu inherited the desktop rule ul{display:flex;flex-wrap:nowrap}, so it
+   rendered as a 40px box with nine items crammed in — the mobile nav did not
+   work at all. Size the column to the toggle, pin it right, and give the open
+   menu a real dropdown panel. */
+@media (max-width:1024px){
   .e-con.e-flex.rs-hdr{--flex-wrap:nowrap;--align-items:center}
   .e-con.e-flex.rs-hdr-l{--flex-basis:auto;--width:auto;--flex-grow:0;--flex-shrink:0;order:1}
   .e-con.e-flex.rs-hdr-r{--flex-basis:auto;--width:auto;--flex-grow:0;--flex-shrink:0;
     order:2;margin-left:auto}
-  .e-con.e-flex.rs-hdr-c{--flex-basis:auto;--width:auto;--flex-grow:0;--flex-shrink:0;order:3}
-  /* the toggle's dropdown must not be clipped by the nav column's scroller */
-  .rs-hdr-c{overflow:visible;max-width:none}
-  .rs-hdr-nav .hfe-nav-menu__toggle,.rs-hdr-nav [class*="menu-toggle"]{margin-left:0}
+  .e-con.e-flex.rs-hdr-c{--flex-basis:auto;--width:44px;--flex-grow:0;--flex-shrink:0;order:3}
+
+  .rs-hdr{overflow:visible}
+  .rs-hdr-c{position:relative;overflow:visible;
+    width:44px;min-width:44px;max-width:44px}
+  .rs-hdr-nav,.rs-hdr-nav .elementor-widget-container,
+  .rs-hdr-nav .hfe-nav-menu{width:44px;min-width:0;max-width:44px;position:static}
+  .rs-hdr-nav .hfe-nav-menu__toggle{margin:0 auto}
+
+  /* the open menu: a panel under the bar, anchored to the right edge */
+  .rs-hdr-nav ul.hfe-nav-menu{position:absolute;top:calc(100% + 12px);right:0;left:auto;
+    display:flex;flex-direction:column;flex-wrap:nowrap;
+    width:min(300px,calc(100vw - 32px));max-width:none;
+    background:#0A0907;border:1px solid #2A2419;border-radius:14px;
+    padding:8px;box-shadow:0 22px 48px rgba(0,0,0,.6);z-index:120}
+  .rs-hdr-nav ul.hfe-nav-menu li{width:100%;flex:0 0 auto;display:block}
+  .rs-hdr-nav ul.hfe-nav-menu li a.hfe-menu-item{width:100%;display:flex;align-items:center;
+    padding:12px 14px!important;min-height:46px;border-radius:9px}
+  .rs-hdr-nav ul.hfe-nav-menu li a.hfe-menu-item::after{display:none}
+  .rs-hdr-nav ul.hfe-nav-menu li a.hfe-menu-item:hover,
+  .rs-hdr-nav ul.hfe-nav-menu li a.hfe-menu-item:focus-visible{background:#1A160F;color:#FDF48A}
 }
 /* narrow phones: trim so all three still share the line at 360px */
 @media (max-width:400px){
-  .rs-hdr-logo img{width:110px;height:38px}
+  .rs-hdr-logo img{width:118px;height:40px}
   .e-con.e-flex.rs-hdr-l{--padding-inline-end:8px}
   .rs-hdr-l{padding-inline-end:8px}
-  .rs-hdr-cta .rs-live{padding:0 9px;font-size:10.5px;letter-spacing:.06em}
+  .rs-hdr-cta .rs-live{padding:0 11px;font-size:11px;letter-spacing:.07em}
   .e-con.e-flex.rs-hdr{--column-gap:6px;--gap:6px}
 }
