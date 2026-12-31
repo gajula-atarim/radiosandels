@@ -710,7 +710,6 @@ a.rs-pill:hover,button.rs-pill:hover{transform:translateY(-2px);box-shadow:0 9px
 
 /* -- responsive -- */
 @media (max-width:1100px){
-  .rs-hradio{display:none}
   .rs-g{padding:72px 28px}
   .rs-st{padding:0 28px 26px}
 }
@@ -952,12 +951,25 @@ footer.elementor-location-footer,.ehf-footer footer{background:#0C0A08;color:#F6
   min-height:0;width:auto;display:inline-flex;box-shadow:none;transform:none}
 .rs-hcta .rs-hbtn:hover,.rs-hcta .rs-hlink:hover{background:none;box-shadow:none;transform:none}
 
-/* radio cutout moved into the text column, above the headline (client direction,
-   differs from the reference which parks it in the top-right corner) */
-.rs-hpn-in .rs-hradio{position:static;right:auto;top:auto;bottom:auto;
-  width:clamp(104px,10.4vw,150px);margin:0 0 20px;z-index:auto;display:block}
-.rs-hpn-in .rs-hradio img{width:100%;height:auto;display:block}
-@media (max-width:780px){.rs-hpn-in .rs-hradio{width:96px;margin-bottom:14px}}
+/* Radio cutout sits inline beside the LIVE NOW row (client direction; the
+   reference parks a large one in the top-right corner). The panel becomes a
+   wrapping row so the radio and the eyebrow share line 1 and everything below
+   takes full width. 52px is the floor: the dial and grille stop reading below
+   about 48px. align-items:center puts the radio on the eyebrow's optical centre. */
+.e-con.e-flex.rs-hpn-in{--flex-direction:row;--flex-wrap:wrap;--align-items:center;
+  --gap:0px;--row-gap:0px;--column-gap:13px}
+.rs-hpn-in > .rs-hradio{flex:0 0 auto;width:auto;order:1;align-self:center;
+  position:static;right:auto;top:auto;bottom:auto;margin:0;z-index:auto;display:block;
+  filter:drop-shadow(0 7px 13px rgba(10,9,7,.55))}
+.rs-hpn-in > .rs-hradio .elementor-widget-container{line-height:0}
+.rs-hpn-in > .rs-hradio img{width:52px;height:auto;display:block}
+.rs-hpn-in > .elementor-widget-text-editor:has(.rs-hlive){flex:0 0 auto;width:auto;
+  order:2;align-self:center}
+.rs-hpn-in .rs-hlive{margin-bottom:0}
+.rs-hpn-in > .rs-hh{flex:0 0 100%;width:100%;order:3;margin-top:16px}
+.rs-hpn-in > .elementor-widget-text-editor:not(:has(.rs-hlive)){flex:0 0 100%;width:100%;order:4}
+.e-con.e-flex.rs-hpn-in > .rs-hcta{flex:0 0 100%;--width:100%;order:5}
+@media (max-width:780px){.rs-hpn-in > .rs-hradio img{width:46px}}
 
 /* ===== stat strip: tuning ruler, baseline and sweeping needle (kit markup restored) ===== */
 .rs-st-deco{position:static;margin:0}
