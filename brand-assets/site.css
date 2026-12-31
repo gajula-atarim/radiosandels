@@ -1324,3 +1324,14 @@ header:has(.rs-hdr){position:sticky;top:0;z-index:100}
 :root{--rs-hdr-h:96px}
 @media (max-width:1024px){:root{--rs-hdr-h:82px}}
 @media (max-width:380px){:root{--rs-hdr-h:76px}}
+
+/* The sticky header is in flow, so shrinking it shortens the document above and
+   the page lurches up by the difference. Hold the wrapper at its full height
+   and let only the painted bar shrink; the uncovered strip is transparent and
+   must not swallow clicks. */
+#masthead{min-height:128px}
+#masthead.rs-stuck{pointer-events:none}
+#masthead.rs-stuck .rs-hdr{pointer-events:auto}
+@media (max-width:1024px){#masthead{min-height:96px}}
+@media (max-width:440px){#masthead{min-height:84px}}
+@media (max-width:380px){#masthead{min-height:78px}}
