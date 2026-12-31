@@ -1353,3 +1353,18 @@ header:has(.rs-hdr){position:sticky;top:0;z-index:100}
   .e-con.e-flex.rs-stat{--width:100%}
   .rs-stat{min-width:0}
 }
+
+/* ===== day tabs on phones =====
+   The three pills measure 140 + 155 + 133 plus gaps = 448 against 350 of
+   content, so Sunday wrapped; and the active pill sat 10px below its
+   neighbour. Equal thirds on one row, all sharing a baseline. */
+@media (max-width:780px){
+  .rs-wk-tabs .e-n-tabs-heading{display:grid!important;
+    grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;
+    align-items:stretch!important;justify-content:stretch!important}
+  .rs-wk-tabs .e-n-tab-title{width:100%!important;margin:0!important;
+    padding:0 6px!important;font-size:11px!important;letter-spacing:.06em!important;
+    min-height:46px!important;height:46px!important;
+    display:flex!important;align-items:center!important;justify-content:center!important;
+    text-align:center;white-space:nowrap;transform:none!important}
+}
