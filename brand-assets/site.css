@@ -1587,3 +1587,30 @@ body > .rs-intro{z-index:2000}
   #contact .rs-wm{font-size:clamp(92px,26vw,190px);bottom:-7%;white-space:nowrap}
   .rs-g[id="contact"]{padding-top:52px;padding-bottom:30px}
 }
+
+/* ===== say hello: the studio address shown as the place =====
+   The card ran 1360x234 with roughly 600px of empty middle and the address as
+   plain text. The right-hand column now carries the shopfront photo with the
+   address over it, which also fills the card. */
+.e-con.e-flex.rs-ft-cr{--flex-basis:440px;--flex-grow:0;--flex-shrink:1;
+  --padding-block-start:0px;--padding-block-end:0px;--padding-inline-start:0px;--padding-inline-end:0px}
+.rs-ft-cr{border-left:0;padding-left:0;min-width:0}
+.rs-ft-shot{position:relative;width:100%;min-height:280px;border-radius:14px;overflow:hidden;
+  border:1px solid #241F16}
+.rs-ft-shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.rs-ft-shot::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(to top,rgba(10,9,7,.95) 20%,rgba(10,9,7,.3) 62%,rgba(10,9,7,.05))}
+.rs-ft-shot .rs-ft-ad{position:absolute;left:0;right:0;bottom:0;z-index:2;
+  padding:24px 26px;margin:0;font-style:normal;font-size:14.5px;line-height:1.65;color:#F6F1E7}
+.rs-ft-shot .rs-eyebrow{margin-bottom:9px}
+/* the card no longer needs the old divider or a fixed height */
+.rs-ft-top{align-items:stretch}
+.e-con.e-flex.rs-ft-cl{--flex-grow:1;--flex-shrink:1;--flex-basis:420px;--justify-content:center}
+@media (max-width:900px){
+  .e-con.e-flex.rs-ft-cr{--flex-basis:100%;--width:100%}
+  .rs-ft-shot{min-height:200px}
+}
+@media (max-width:640px){
+  .rs-ft-shot{min-height:170px}
+  .rs-ft-shot .rs-ft-ad{padding:18px 18px;font-size:13.5px}
+}
