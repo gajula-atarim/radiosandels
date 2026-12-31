@@ -1421,3 +1421,53 @@ body > .rs-intro{z-index:2000}
   .rs-sweep > div:nth-child(2){margin:0 20px!important}
   .rs-sweep > div:first-child,.rs-sweep > div:last-child{gap:20px!important}
 }
+
+/* ===== Who to call: contacts as positions on a tuning scale =====
+   Replaces the four-column table. Names vary in width (110-150px), so a role
+   column beside them gave a different gap on every row; name, role and number
+   are stacked in one column instead, with a needle marking each position. */
+.rs-dialdir{position:relative;margin-top:18px;padding-top:56px}
+.rs-dd-bar{position:absolute;top:34px;left:0;right:0;height:38px;
+  background:repeating-linear-gradient(to right,rgba(251,235,30,.26) 0 1px,transparent 1px 13px);
+  border-top:1px solid #241F16;border-bottom:1px solid #241F16}
+.rs-dd-cols{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));
+  list-style:none;margin:0;padding:0}
+.rs-dd-c{position:relative;padding:64px 20px 0;min-width:0}
+.rs-dd-needle{position:absolute;top:-20px;left:20px;width:2px;height:78px;background:#FBEB1E;
+  box-shadow:0 0 14px 2px rgba(251,235,30,.5);transition:box-shadow .35s,height .35s}
+.rs-dd-reg{position:absolute;top:-52px;left:20px;font-family:Archivo;font-size:10.5px;font-weight:800;
+  letter-spacing:.24em;color:#FBEB1E;text-transform:uppercase;white-space:nowrap}
+.rs-dd-nm{display:block;font-family:Anton;font-weight:400;font-size:23px;line-height:1.1;
+  letter-spacing:.01em;color:#F6F1E7}
+.rs-dd-ro{display:block;color:#79736A;font-size:12.5px;line-height:1.4;margin-top:3px}
+.rs-dd-ph{display:inline-block;margin-top:12px;font-family:Anton;font-weight:400;font-size:22px;
+  color:#FBEB1E!important;text-decoration:none;letter-spacing:.01em;
+  border-bottom:1px solid transparent;transition:border-color .3s}
+.rs-dd-ph-sm{font-family:Archivo;font-weight:700;font-size:12.5px;line-height:1.4;word-break:break-word}
+.rs-dd-c:hover .rs-dd-needle{height:92px;box-shadow:0 0 22px 5px rgba(251,235,30,.75)}
+.rs-dd-c:hover .rs-dd-ph{border-bottom-color:#FBEB1E}
+.rs-dd-ph:focus-visible{outline:2px solid #FBEB1E;outline-offset:3px}
+
+/* tablet: three across, then two — the scale still runs behind them */
+@media (max-width:1024px){
+  .rs-dd-cols{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:52px}
+  .rs-dd-c{padding-top:64px}
+  .rs-dd-c:nth-child(n+4) .rs-dd-needle{top:-8px;height:58px}
+  .rs-dd-c:nth-child(n+4) .rs-dd-reg{top:-34px}
+}
+/* phone: the scale turns on its side — needle becomes a left rail per entry */
+@media (max-width:640px){
+  .rs-dialdir{padding-top:0;margin-top:22px}
+  .rs-dd-bar{display:none}
+  .rs-dd-cols{grid-template-columns:1fr;row-gap:0}
+  .rs-dd-c{padding:18px 0 18px 22px;border-bottom:1px solid #241F16}
+  .rs-dd-c:last-child{border-bottom:0}
+  .rs-dd-needle{top:18px;left:0;width:2px;height:calc(100% - 36px);box-shadow:0 0 12px 2px rgba(251,235,30,.4)}
+  .rs-dd-reg{position:static;display:block;margin-bottom:6px}
+  .rs-dd-nm{font-size:22px}
+  .rs-dd-ph{font-size:21px;margin-top:8px}
+  .rs-dd-c:hover .rs-dd-needle{height:calc(100% - 36px)}
+}
+@media (prefers-reduced-motion:reduce){
+  .rs-dd-needle,.rs-dd-ph{transition:none}
+}
