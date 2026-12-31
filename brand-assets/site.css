@@ -1638,3 +1638,10 @@ a.rs-pill.rs-ghost:hover *{color:#F6F1E7!important}
 a.rs-pill.rs-ghost-d:hover,a.rs-pill.rs-ghost-d:hover *{color:#0A0907!important}
 /* the Listen-live header pill is also a solid pill */
 .rs-hdr-cta a.rs-live:hover,.rs-hdr-cta a.rs-live:hover *{color:#0A0907!important}
+
+/* The intro moves itself onto <body>, so hiding .rs-intro-host no longer
+   reaches it and the CRT kept playing for reduced-motion users. Hide the
+   overlay itself, wherever it has been placed. */
+@media (prefers-reduced-motion:reduce){
+  .rs-intro-host,.rs-intro,body > .rs-intro{display:none!important}
+}
