@@ -1303,6 +1303,9 @@ header:has(.rs-hdr){position:sticky;top:0;z-index:100}
 /* on desktop the nav links (min-height 44 + 20 padding, content-box) are the
    tallest thing in the bar, so the logo alone cannot bring it down */
 @media (min-width:1025px){
+  /* the toggle is not used at this width and was still reserving 44px inside
+     the nav column, holding the bar open */
+  .rs-hdr-nav .hfe-nav-menu__toggle{display:none!important}
   .rs-hdr-nav .menu-item a.hfe-menu-item{transition:padding .22s ease,min-height .22s ease}
   #masthead.rs-stuck .rs-hdr-nav .menu-item a.hfe-menu-item{
     padding-top:4px!important;padding-bottom:4px!important;min-height:34px}
