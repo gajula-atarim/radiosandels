@@ -1705,3 +1705,15 @@ a.rs-pill.rs-ghost-d:hover,a.rs-pill.rs-ghost-d:hover *{color:#0A0907!important}
 /* The mobile boundary was 780, so 768 (iPad Mini portrait, and the common
    tablet breakpoint) fell into the phone rules and took the 20px inset. Moved
    to 767/768 so 768 is a tablet throughout, not just for padding. */
+
+/* The mobile frame rule was .rs-vs (0,1,0) but the base is .rs-tiles .rs-vs
+   (0,2,0), so 16:9 held on phones and the 227px Reijo caption overflowed a
+   197px frame. Match the specificity and trim the caption to fit. */
+@media (max-width:767px){
+  .rs-tiles .rs-vs,.rs-vs{aspect-ratio:4/3}
+  .rs-vs-cap{padding:18px 18px 18px}
+  .rs-vs-cap .rs-tile-n{font-size:clamp(24px,7.2vw,32px);margin-top:6px}
+  .rs-vs-cap .rs-tile-p{font-size:13px;line-height:1.5;margin-top:8px}
+  .rs-vs-cap .rs-tile-s{font-size:13px;margin-top:6px}
+  .rs-vs-cap .rs-eyebrow{font-size:10px;letter-spacing:.2em}
+}
