@@ -1696,3 +1696,8 @@ a.rs-pill.rs-ghost-d:hover,a.rs-pill.rs-ghost-d:hover *{color:#0A0907!important}
 /* Finnish brings umlauts (KOKO PAIVAN) that rise above the cap height, so the
    0.98 leading set for the English headline left 1.5px between the lines' ink.
    1.1 gives about 10px of clear space without loosening the block. */
+
+/* skip-link target: present for keyboard users, no layout footprint */
+.rs-skip-host,.rs-skip-target{height:0;margin:0;padding:0;line-height:0}
+.rs-skip-target{scroll-margin-top:var(--rs-hdr-h)}
+.rs-skip-target:focus{outline:none}
