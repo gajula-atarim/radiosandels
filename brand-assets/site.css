@@ -1506,3 +1506,18 @@ body > .rs-intro{z-index:2000}
   .rs-proof-l{font-size:9.5px;letter-spacing:.16em;margin-top:6px}
   .rs-proof-i{padding-left:12px}
 }
+
+/* ===== roster: four across, so eight people fill two full rows =====
+   auto-fit with a 360px minimum gave three columns at 1440, leaving the third
+   row half empty. Fixed track counts instead; the portrait and type step down
+   so the narrower card still holds the longest name on one line. */
+@media (min-width:1200px){
+  .rs-ppl-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .rs-ppl{grid-template-columns:84px minmax(0,1fr);column-gap:13px;padding:14px 15px}
+  .rs-ppl img{width:84px!important;height:112px!important}
+  .rs-ppl-n{font-size:16px}
+  .rs-ppl-i{font-size:15px}
+}
+@media (min-width:781px) and (max-width:1199px){
+  .rs-ppl-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
