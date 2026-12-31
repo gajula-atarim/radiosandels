@@ -1337,13 +1337,19 @@ header:has(.rs-hdr){position:sticky;top:0;z-index:100}
 @media (max-width:380px){#masthead{min-height:78px}}
 
 /* ===== stats: 2 x 2 on phones =====
-   The tiles use flex-basis:170px, which at 350px of content leaves room for
-   one per row (170 + 22 gap + 170 = 362), so they stacked 1 x 4. */
+   .rs-st-grid is a CSS grid, not flex: repeat(auto-fit,minmax(min(170px,100%),1fr))
+   resolves to a single 310px column at 390, so the tiles stacked 1 x 4 and no
+   flex-basis could change it. Set the track count directly. */
 @media (max-width:780px){
-  .e-con.e-flex.rs-st-grid{--gap:16px;--row-gap:20px;--column-gap:16px}
-  .e-con.e-flex.rs-stat{--flex-basis:calc(50% - 8px);--width:calc(50% - 8px);
-    --flex-grow:0;--flex-shrink:0}
+  .rs-st-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 16px}
+  .e-con.e-flex.rs-stat{--width:100%;--flex-basis:auto;--flex-grow:0;--flex-shrink:1}
   .rs-stat{min-width:0}
   .rs-stat .rs-num{font-size:clamp(30px,9vw,40px)}
   .rs-stat-l{font-size:11px;letter-spacing:.1em}
+}
+/* and a tidy single row on tablets, rather than auto-fit's ragged 3 + 1 */
+@media (min-width:781px) and (max-width:1024px){
+  .rs-st-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .e-con.e-flex.rs-stat{--width:100%}
+  .rs-stat{min-width:0}
 }
