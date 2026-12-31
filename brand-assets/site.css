@@ -1238,6 +1238,26 @@ header:has(.rs-hdr){position:sticky;top:0;z-index:100}
   .rs-hdr-nav nav.hfe-dropdown.menu-is-active a.hfe-menu-item::after{display:none}
   .rs-hdr-nav nav.hfe-dropdown.menu-is-active a.hfe-menu-item:hover,
   .rs-hdr-nav nav.hfe-dropdown.menu-is-active a.hfe-menu-item:focus-visible{background:#1A160F;color:#FDF48A}
+
+  /* UAE emits a default white dropdown from the widget's own generated CSS
+     (.elementor-NN .elementor-element-xxx nav.hfe-dropdown ...), which outranks
+     plain class selectors, so the panel's colours need !important here. */
+  .rs-hdr-nav nav.hfe-dropdown.menu-is-active,
+  .rs-hdr-nav nav.hfe-dropdown.menu-is-active .menu-item a.hfe-menu-item,
+  .rs-hdr-nav nav.hfe-dropdown.menu-is-active .menu-item a.hfe-sub-menu-item,
+  .rs-hdr-nav nav.hfe-dropdown.menu-is-active .sub-menu{
+    background-color:#0A0907!important}
+  .rs-hdr-nav nav.hfe-dropdown.menu-is-active .menu-item a.hfe-menu-item{
+    color:#E6DFD2!important;box-sizing:border-box;width:100%!important;
+    min-height:48px!important;height:auto!important;
+    padding:11px 14px!important;line-height:1.3!important;
+    font-size:13px!important;letter-spacing:.12em}
+  .rs-hdr-nav nav.hfe-dropdown.menu-is-active .menu-item{border:0!important}
+  .rs-hdr-nav nav.hfe-dropdown.menu-is-active .menu-item + .menu-item{
+    border-top:1px solid #241F16!important}
+  .rs-hdr-nav nav.hfe-dropdown.menu-is-active .menu-item a.hfe-menu-item:hover,
+  .rs-hdr-nav nav.hfe-dropdown.menu-is-active .menu-item a.hfe-menu-item:focus-visible{
+    background-color:#1A160F!important;color:#FDF48A!important}
 }
 /* narrow phones: trim so logo + pill + toggle still share one line */
 @media (max-width:440px){
