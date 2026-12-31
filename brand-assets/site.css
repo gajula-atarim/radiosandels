@@ -1576,11 +1576,14 @@ body > .rs-intro{z-index:2000}
 #contact .rs-ft-bar{margin-top:26px}
 #contact .rs-ft-sig{margin-top:40px}
 /* smaller and barely bleeding, so the whole word reads below the columns */
-/* it was wrapping to two lines (390px tall), which pushed its top back up
-   behind the columns; one line keeps the whole word in the clear band */
-#contact .rs-wm{font-size:clamp(110px,18vw,300px);bottom:-2%;right:-1%;
-  white-space:nowrap;max-width:none}
+/* Only the top of the letters should show, the rest running off the bottom
+   edge. Its computed line-height was `normal`, not the kit's .72 — an earlier
+   rule of mine (.rs-g>...:has(.rs-wm)>*) was overriding it — so the box was
+   390px and sat too high, behind the link columns. With .72 restored:
+   box = 0.72 x font-size; the negative bottom offset sets how much is cut. */
+#contact .rs-wm{font-size:clamp(150px,29vw,420px);line-height:.72!important;
+  bottom:-11%;right:-1%;white-space:nowrap;max-width:none}
 @media (max-width:780px){
-  #contact .rs-wm{font-size:clamp(68px,17vw,130px);bottom:-1%;white-space:nowrap}
+  #contact .rs-wm{font-size:clamp(92px,26vw,190px);bottom:-7%;white-space:nowrap}
   .rs-g[id="contact"]{padding-top:52px;padding-bottom:30px}
 }
