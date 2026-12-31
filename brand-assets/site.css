@@ -1222,19 +1222,22 @@ header:has(.rs-hdr){position:sticky;top:0;z-index:100}
   /* The open menu: UAE's JS promotes the parent <nav> to the dropdown and
      writes an inline width taken from the container it measured — our 44px
      column — so the panel has to be sized here, over that inline style. */
-  .rs-hdr-nav nav.hfe-dropdown{
+  /* hfe-dropdown is on the nav at all times, so the panel chrome must be
+     scoped to menu-is-active or the closed bar inherits its padding/border */
+  .rs-hdr-nav nav.hfe-dropdown{padding:0;border:0;background:none;box-shadow:none}
+  .rs-hdr-nav nav.hfe-dropdown.menu-is-active{
     width:min(300px,calc(100vw - 32px))!important;
     left:auto!important;right:0!important;top:calc(100% + 12px)!important;
     background:#0A0907;border:1px solid #2A2419;border-radius:14px;
     padding:8px;box-shadow:0 22px 48px rgba(0,0,0,.6)}
-  .rs-hdr-nav nav.hfe-dropdown ul.hfe-nav-menu{position:relative;width:100%;max-width:none;
+  .rs-hdr-nav nav.hfe-dropdown.menu-is-active ul.hfe-nav-menu{position:relative;width:100%;max-width:none;
     display:flex;flex-direction:column;flex-wrap:nowrap;background:none;border:0;padding:0}
-  .rs-hdr-nav nav.hfe-dropdown li{width:100%;flex:0 0 auto;display:block}
-  .rs-hdr-nav nav.hfe-dropdown a.hfe-menu-item{width:100%;display:flex;align-items:center;
+  .rs-hdr-nav nav.hfe-dropdown.menu-is-active li{width:100%;flex:0 0 auto;display:block}
+  .rs-hdr-nav nav.hfe-dropdown.menu-is-active a.hfe-menu-item{width:100%;display:flex;align-items:center;
     padding:12px 14px!important;min-height:46px;border-radius:9px}
-  .rs-hdr-nav nav.hfe-dropdown a.hfe-menu-item::after{display:none}
-  .rs-hdr-nav nav.hfe-dropdown a.hfe-menu-item:hover,
-  .rs-hdr-nav nav.hfe-dropdown a.hfe-menu-item:focus-visible{background:#1A160F;color:#FDF48A}
+  .rs-hdr-nav nav.hfe-dropdown.menu-is-active a.hfe-menu-item::after{display:none}
+  .rs-hdr-nav nav.hfe-dropdown.menu-is-active a.hfe-menu-item:hover,
+  .rs-hdr-nav nav.hfe-dropdown.menu-is-active a.hfe-menu-item:focus-visible{background:#1A160F;color:#FDF48A}
 }
 /* narrow phones: trim so logo + pill + toggle still share one line */
 @media (max-width:440px){
