@@ -1614,3 +1614,26 @@ body > .rs-intro{z-index:2000}
   .rs-ft-shot{min-height:170px}
   .rs-ft-shot .rs-ft-ad{padding:18px 18px;font-size:13.5px}
 }
+
+/* ===== hover colours: beat the theme's a:hover =====
+   Hello Elementor ships `a:active, a:hover{color:#333366}`. The news cards and
+   the pills are anchors, so on hover their text turned navy, and the solid
+   pill's label went pale yellow on yellow. The kit's own intent is
+   .rs-solid:hover{color:#0A0907} and the card lifting with its text unchanged. */
+.rs-nc:hover,.rs-nc:active,.rs-nc:focus-visible,
+.rs-nc:hover .rs-nc-h,.rs-nc:active .rs-nc-h,.rs-nc:focus-visible .rs-nc-h{
+  color:#F6F1E7!important}
+.rs-nc:hover .rs-nc-k,.rs-nc:active .rs-nc-k{color:#FBEB1E!important}
+.rs-nc:hover .rs-nc-s,.rs-nc:active .rs-nc-s{color:#9B948A!important}
+.rs-nc:hover .rs-nc-more,.rs-nc:active .rs-nc-more{color:#FBEB1E!important}
+
+/* solid pills keep ink on yellow; ghost pills keep ivory */
+a.rs-pill.rs-solid:hover,a.rs-pill.rs-solid:active,a.rs-pill.rs-solid:focus-visible,
+a.rs-pill.rs-solid:hover *,a.rs-pill.rs-solid:active *,
+.rs-hcta .elementor-button:hover,.rs-hcta .elementor-button:hover *,
+.rs-hbtn .elementor-button:hover,.rs-hbtn .elementor-button:hover *{color:#0A0907!important}
+a.rs-pill.rs-ghost:hover,a.rs-pill.rs-ghost:active,
+a.rs-pill.rs-ghost:hover *{color:#F6F1E7!important}
+a.rs-pill.rs-ghost-d:hover,a.rs-pill.rs-ghost-d:hover *{color:#0A0907!important}
+/* the Listen-live header pill is also a solid pill */
+.rs-hdr-cta a.rs-live:hover,.rs-hdr-cta a.rs-live:hover *{color:#0A0907!important}
