@@ -1337,7 +1337,11 @@ header:has(.rs-hdr){position:sticky;top:0;z-index:100}
    and let only the painted bar shrink; the uncovered strip is transparent and
    must not swallow clicks. */
 #masthead{min-height:128px}
-#masthead.rs-stuck{pointer-events:none}
+/* The wrapper carries the theme's ink background. Holding it at full height
+   so the page does not lurch meant the uncovered strip below the shrunken bar
+   painted as a second black band. The bar is full-width and paints its own
+   background, so the wrapper can go transparent while stuck. */
+#masthead.rs-stuck{pointer-events:none;background:transparent!important}
 #masthead.rs-stuck .rs-hdr{pointer-events:auto}
 @media (max-width:1024px){#masthead{min-height:96px}}
 @media (max-width:440px){#masthead{min-height:84px}}
