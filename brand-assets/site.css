@@ -1394,3 +1394,23 @@ header:has(.rs-hdr){position:sticky;top:0;z-index:100}
 /* the intro moves itself onto <body> so no ancestor transform can clip it;
    there it needs to outrank the sticky header's z-index */
 body > .rs-intro{z-index:2000}
+
+/* ===== intro dial: land the needle on 106.3 =====
+   The sweep is [left group flex:1 1 0][106.3 flex:none][right group flex:1 1 0]
+   with the needle pinned at 50%. Flex items do not shrink below min-content
+   unless min-width is set, so the side groups kept their full text width
+   (~918px each), pushed 106.3 far to the right and left the needle sitting on
+   100.1 at desktop and 94.5 on a phone. min-width:0 lets the sides share the
+   remaining space evenly, which re-centres the target under the needle. */
+.rs-sweep > div{min-width:0}
+.rs-sweep > div:first-child,.rs-sweep > div:last-child{overflow:hidden}
+@media (max-width:1100px){
+  .rs-sweep{font-size:54px}
+  .rs-sweep > div:nth-child(2){margin:0 34px!important}
+  .rs-sweep > div:first-child,.rs-sweep > div:last-child{gap:28px!important}
+}
+@media (max-width:780px){
+  .rs-sweep{font-size:40px}
+  .rs-sweep > div:nth-child(2){margin:0 20px!important}
+  .rs-sweep > div:first-child,.rs-sweep > div:last-child{gap:20px!important}
+}
