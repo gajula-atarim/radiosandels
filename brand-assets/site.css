@@ -1197,3 +1197,27 @@ header:has(.rs-hdr){position:sticky;top:0;z-index:100}
   .rs-gnote::after{visibility:visible;position:absolute;inset:0;content:
     "Eleven transmitters across six regions, and the web radio everywhere else."}
 }
+
+/* ===== mobile header: one row, hamburger at the right edge =====
+   UAE swaps the nav for a 40px toggle at 834px and below, but .rs-hdr-c was
+   still claiming a full-width line, so a 40px button occupied a whole row and
+   the bar ran to two rows. Put logo / Listen live / toggle on one line, with
+   the toggle pinned to the right end. */
+@media (max-width:780px){
+  .e-con.e-flex.rs-hdr{--flex-wrap:nowrap;--align-items:center}
+  .e-con.e-flex.rs-hdr-l{--flex-basis:auto;--width:auto;--flex-grow:0;--flex-shrink:0;order:1}
+  .e-con.e-flex.rs-hdr-r{--flex-basis:auto;--width:auto;--flex-grow:0;--flex-shrink:0;
+    order:2;margin-left:auto}
+  .e-con.e-flex.rs-hdr-c{--flex-basis:auto;--width:auto;--flex-grow:0;--flex-shrink:0;order:3}
+  /* the toggle's dropdown must not be clipped by the nav column's scroller */
+  .rs-hdr-c{overflow:visible;max-width:none}
+  .rs-hdr-nav .hfe-nav-menu__toggle,.rs-hdr-nav [class*="menu-toggle"]{margin-left:0}
+}
+/* narrow phones: trim so all three still share the line at 360px */
+@media (max-width:400px){
+  .rs-hdr-logo img{width:110px;height:38px}
+  .e-con.e-flex.rs-hdr-l{--padding-inline-end:8px}
+  .rs-hdr-l{padding-inline-end:8px}
+  .rs-hdr-cta .rs-live{padding:0 9px;font-size:10.5px;letter-spacing:.06em}
+  .e-con.e-flex.rs-hdr{--column-gap:6px;--gap:6px}
+}
