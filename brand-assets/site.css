@@ -1289,3 +1289,27 @@ header:has(.rs-hdr){position:sticky;top:0;z-index:100}
 /* the close icon shown while the panel is open */
 .rs-hdr-nav nav.hfe-dropdown.menu-is-active ~ * svg,
 .rs-hdr-nav .hfe-nav-menu__toggle[aria-expanded="true"] svg{fill:#FBEB1E!important}
+
+/* ===== shrink the sticky bar once it leaves the top =====
+   #masthead gets .rs-stuck from an IntersectionObserver in the header template
+   (CSS has no cross-browser :stuck state). */
+.rs-hdr-js{display:none!important}
+.rs-hdr-logo img,.e-con.e-flex.rs-hdr{
+  transition:width .22s ease,height .22s ease,
+             padding-block-start .22s ease,padding-block-end .22s ease}
+#masthead.rs-stuck .e-con.e-flex.rs-hdr{--padding-block-start:8px;--padding-block-end:8px}
+#masthead.rs-stuck .rs-hdr{padding-block-start:8px;padding-block-end:8px}
+#masthead.rs-stuck .rs-hdr-logo img{width:90px;height:60px}
+@media (max-width:1024px){
+  #masthead.rs-stuck .rs-hdr-logo img{width:72px;height:48px}
+}
+@media (max-width:380px){
+  #masthead.rs-stuck .rs-hdr-logo img{width:66px;height:44px}
+}
+@media (prefers-reduced-motion:reduce){
+  .rs-hdr-logo img,.e-con.e-flex.rs-hdr{transition:none}
+}
+/* anchors land against the shrunken bar, since the page is scrolled by then */
+:root{--rs-hdr-h:96px}
+@media (max-width:1024px){:root{--rs-hdr-h:82px}}
+@media (max-width:380px){:root{--rs-hdr-h:76px}}
