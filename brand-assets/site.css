@@ -1675,3 +1675,20 @@ a.rs-pill.rs-ghost-d:hover,a.rs-pill.rs-ghost-d:hover *{color:#0A0907!important}
   .e-con.e-flex.rs-hero{--padding-inline-start:20px;--padding-inline-end:20px}
   .e-con.e-flex.rs-st{--padding-inline-start:20px;--padding-inline-end:20px}
 }
+
+/* direct padding declarations outrank the Elementor variables, so the edge
+   rule has to be restated on the elements themselves */
+.rs-hero{padding-inline:40px}
+.rs-st{padding-inline:40px}
+.rs-st-grid{padding-inline:0}
+@media (max-width:1100px){
+  .rs-hero{padding-inline:28px}
+  .rs-st{padding-inline:28px}
+  .rs-st-grid{padding-inline:0}
+}
+@media (max-width:780px){
+  .rs-hero{padding-inline:20px}
+  .rs-st{padding-inline:20px}
+  .rs-st-grid{padding-inline:0}
+  .rs-hcard{padding:0 0 48px}
+}
