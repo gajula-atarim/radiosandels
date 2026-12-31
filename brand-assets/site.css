@@ -1219,24 +1219,32 @@ header:has(.rs-hdr){position:sticky;top:0;z-index:100}
   .rs-hdr-nav .hfe-nav-menu{width:44px;min-width:0;max-width:44px;position:static}
   .rs-hdr-nav .hfe-nav-menu__toggle{margin:0 auto}
 
-  /* the open menu: a panel under the bar, anchored to the right edge */
-  .rs-hdr-nav ul.hfe-nav-menu{position:absolute;top:calc(100% + 12px);right:0;left:auto;
-    display:flex;flex-direction:column;flex-wrap:nowrap;
-    width:min(300px,calc(100vw - 32px));max-width:none;
+  /* The open menu: UAE's JS promotes the parent <nav> to the dropdown and
+     writes an inline width taken from the container it measured — our 44px
+     column — so the panel has to be sized here, over that inline style. */
+  .rs-hdr-nav nav.hfe-dropdown{
+    width:min(300px,calc(100vw - 32px))!important;
+    left:auto!important;right:0!important;top:calc(100% + 12px)!important;
     background:#0A0907;border:1px solid #2A2419;border-radius:14px;
-    padding:8px;box-shadow:0 22px 48px rgba(0,0,0,.6);z-index:120}
-  .rs-hdr-nav ul.hfe-nav-menu li{width:100%;flex:0 0 auto;display:block}
-  .rs-hdr-nav ul.hfe-nav-menu li a.hfe-menu-item{width:100%;display:flex;align-items:center;
+    padding:8px;box-shadow:0 22px 48px rgba(0,0,0,.6)}
+  .rs-hdr-nav nav.hfe-dropdown ul.hfe-nav-menu{position:relative;width:100%;max-width:none;
+    display:flex;flex-direction:column;flex-wrap:nowrap;background:none;border:0;padding:0}
+  .rs-hdr-nav nav.hfe-dropdown li{width:100%;flex:0 0 auto;display:block}
+  .rs-hdr-nav nav.hfe-dropdown a.hfe-menu-item{width:100%;display:flex;align-items:center;
     padding:12px 14px!important;min-height:46px;border-radius:9px}
-  .rs-hdr-nav ul.hfe-nav-menu li a.hfe-menu-item::after{display:none}
-  .rs-hdr-nav ul.hfe-nav-menu li a.hfe-menu-item:hover,
-  .rs-hdr-nav ul.hfe-nav-menu li a.hfe-menu-item:focus-visible{background:#1A160F;color:#FDF48A}
+  .rs-hdr-nav nav.hfe-dropdown a.hfe-menu-item::after{display:none}
+  .rs-hdr-nav nav.hfe-dropdown a.hfe-menu-item:hover,
+  .rs-hdr-nav nav.hfe-dropdown a.hfe-menu-item:focus-visible{background:#1A160F;color:#FDF48A}
 }
-/* narrow phones: trim so all three still share the line at 360px */
-@media (max-width:400px){
-  .rs-hdr-logo img{width:118px;height:40px}
+/* narrow phones: trim so logo + pill + toggle still share one line */
+@media (max-width:440px){
+  .rs-hdr-logo img{width:122px;height:42px}
+  .rs-hdr-cta .rs-live{padding:0 12px;font-size:11px;letter-spacing:.07em}
+  .e-con.e-flex.rs-hdr{--column-gap:6px;--gap:6px}
   .e-con.e-flex.rs-hdr-l{--padding-inline-end:8px}
   .rs-hdr-l{padding-inline-end:8px}
-  .rs-hdr-cta .rs-live{padding:0 11px;font-size:11px;letter-spacing:.07em}
-  .e-con.e-flex.rs-hdr{--column-gap:6px;--gap:6px}
+}
+@media (max-width:380px){
+  .rs-hdr-logo img{width:104px;height:36px}
+  .rs-hdr-cta .rs-live{padding:0 9px;font-size:10px;letter-spacing:.05em}
 }
