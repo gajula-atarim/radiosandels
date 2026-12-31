@@ -962,14 +962,18 @@ footer.elementor-location-footer,.ehf-footer footer{background:#0C0A08;color:#F6
   position:static;right:auto;top:auto;bottom:auto;margin:0;z-index:auto;display:block;
   filter:drop-shadow(0 7px 13px rgba(10,9,7,.55))}
 .rs-hpn-in > .rs-hradio .elementor-widget-container{line-height:0}
-.rs-hpn-in > .rs-hradio img{width:52px;height:auto;display:block}
+/* The top 43% of the cutout is the thin antenna, so the solid body's centre
+   sits 21% below the image box's centre. Box-centring therefore lands the
+   text above the radio. Measured off the render: the text ink centre was
+   12.2px above the body ink centre, so lift the radio to meet it. */
+.rs-hpn-in > .rs-hradio img{width:52px;height:auto;display:block;transform:translateY(-12px)}
 .rs-hpn-in > .elementor-widget-text-editor:has(.rs-hlive){flex:0 0 auto;width:auto;
   order:2;align-self:center}
 .rs-hpn-in .rs-hlive{margin-bottom:0}
 .rs-hpn-in > .rs-hh{flex:0 0 100%;width:100%;order:3;margin-top:16px}
 .rs-hpn-in > .elementor-widget-text-editor:not(:has(.rs-hlive)){flex:0 0 100%;width:100%;order:4}
 .e-con.e-flex.rs-hpn-in > .rs-hcta{flex:0 0 100%;--width:100%;order:5}
-@media (max-width:780px){.rs-hpn-in > .rs-hradio img{width:46px}}
+@media (max-width:780px){.rs-hpn-in > .rs-hradio img{width:46px;transform:translateY(-11px)}}
 
 /* ===== stat strip: tuning ruler, baseline and sweeping needle (kit markup restored) ===== */
 .rs-st-deco{position:static;margin:0}
