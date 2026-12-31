@@ -1521,3 +1521,36 @@ body > .rs-intro{z-index:2000}
 @media (min-width:781px) and (max-width:1199px){
   .rs-ppl-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+
+/* ===== newsroom tile: full-width 16:9 auto-slider =====
+   Every team photo is 16:9 but the tile was portrait-shaped, so object-fit
+   cover showed only the middle of the group. Full width at the photos' own
+   ratio keeps the whole room in frame; three shots crossfade on a CSS-only
+   cycle, no script. */
+.e-con.e-flex.rs-tile-sm{--flex-basis:100%;--width:100%;--flex-grow:0;--flex-shrink:0}
+.rs-tile-sm{aspect-ratio:16/9;min-height:0;align-self:auto}
+.rs-ns{position:absolute;inset:0;overflow:hidden}
+.rs-ns-s{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;
+  opacity:0;animation:rsNs 18s linear infinite}
+.rs-ns-s:nth-child(2){animation-delay:6s}
+.rs-ns-s:nth-child(3){animation-delay:12s}
+@keyframes rsNs{0%,31%{opacity:1}36%,95%{opacity:0}100%{opacity:1}}
+.rs-ns-dots{position:absolute;right:20px;top:18px;z-index:3;display:flex;gap:7px}
+.rs-ns-dots i{width:7px;height:7px;border-radius:50%;background:rgba(246,241,231,.3);
+  animation:rsNsDot 18s linear infinite}
+.rs-ns-dots i:nth-child(2){animation-delay:6s}
+.rs-ns-dots i:nth-child(3){animation-delay:12s}
+@keyframes rsNsDot{0%,31%{background:#FBEB1E}36%,95%{background:rgba(246,241,231,.3)}
+  100%{background:#FBEB1E}}
+/* the caption needs to clear the photo, not sit over the faces */
+.rs-tile-sm .rs-tile-cap{z-index:2}
+.rs-tile-sm .rs-tile-c{position:relative}
+@media (prefers-reduced-motion:reduce){
+  .rs-ns-s,.rs-ns-dots i{animation:none}
+  .rs-ns-s:first-child{opacity:1}
+  .rs-ns-dots i:first-child{background:#FBEB1E}
+}
+@media (max-width:640px){
+  .rs-tile-sm{aspect-ratio:4/3}
+  .rs-ns-dots{right:14px;top:14px}
+}
