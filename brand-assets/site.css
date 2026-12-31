@@ -1576,8 +1576,11 @@ body > .rs-intro{z-index:2000}
 #contact .rs-ft-bar{margin-top:26px}
 #contact .rs-ft-sig{margin-top:40px}
 /* smaller and barely bleeding, so the whole word reads below the columns */
-#contact .rs-wm{font-size:clamp(110px,18vw,300px);bottom:-2%;right:-1%}
+/* it was wrapping to two lines (390px tall), which pushed its top back up
+   behind the columns; one line keeps the whole word in the clear band */
+#contact .rs-wm{font-size:clamp(110px,18vw,300px);bottom:-2%;right:-1%;
+  white-space:nowrap;max-width:none}
 @media (max-width:780px){
-  #contact .rs-wm{font-size:clamp(78px,20vw,150px);bottom:-1%}
+  #contact .rs-wm{font-size:clamp(68px,17vw,130px);bottom:-1%;white-space:nowrap}
   .rs-g[id="contact"]{padding-top:52px;padding-bottom:30px}
 }
