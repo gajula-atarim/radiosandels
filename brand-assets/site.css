@@ -1630,8 +1630,9 @@ body > .rs-intro{z-index:2000}
 /* solid pills keep ink on yellow; ghost pills keep ivory */
 a.rs-pill.rs-solid:hover,a.rs-pill.rs-solid:active,a.rs-pill.rs-solid:focus-visible,
 a.rs-pill.rs-solid:hover *,a.rs-pill.rs-solid:active *,
-.rs-hcta .elementor-button:hover,.rs-hcta .elementor-button:hover *,
 .rs-hbtn .elementor-button:hover,.rs-hbtn .elementor-button:hover *{color:#0A0907!important}
+/* the hero's second action is a ghost link, not a pill — it keeps the yellow */
+.rs-hlink .elementor-button:hover,.rs-hlink .elementor-button:hover *{color:#FBEB1E!important}
 a.rs-pill.rs-ghost:hover,a.rs-pill.rs-ghost:active,
 a.rs-pill.rs-ghost:hover *{color:#F6F1E7!important}
 a.rs-pill.rs-ghost-d:hover,a.rs-pill.rs-ghost-d:hover *{color:#0A0907!important}
