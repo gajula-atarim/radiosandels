@@ -1448,12 +1448,19 @@ body > .rs-intro{z-index:2000}
 .rs-dd-c:hover .rs-dd-ph{border-bottom-color:#FBEB1E}
 .rs-dd-ph:focus-visible{outline:2px solid #FBEB1E;outline-offset:3px}
 
-/* tablet: three across, then two — the scale still runs behind them */
+/* tablet: three across, then two. One absolute bar only spans the first row,
+   leaving the wrapped needles floating, so each cell carries its own segment. */
 @media (max-width:1024px){
-  .rs-dd-cols{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:52px}
-  .rs-dd-c{padding-top:64px}
-  .rs-dd-c:nth-child(n+4) .rs-dd-needle{top:-8px;height:58px}
-  .rs-dd-c:nth-child(n+4) .rs-dd-reg{top:-34px}
+  .rs-dialdir{padding-top:0}
+  .rs-dd-bar{display:none}
+  .rs-dd-cols{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:46px}
+  .rs-dd-c{padding:92px 20px 0}
+  .rs-dd-c::before{content:"";position:absolute;top:28px;left:0;right:0;height:38px;
+    background:repeating-linear-gradient(to right,rgba(251,235,30,.26) 0 1px,transparent 1px 13px);
+    border-top:1px solid #241F16;border-bottom:1px solid #241F16}
+  .rs-dd-reg{top:0;left:20px}
+  .rs-dd-needle{top:16px;height:74px}
+  .rs-dd-c:hover .rs-dd-needle{height:86px}
 }
 /* phone: the scale turns on its side — needle becomes a left rail per entry */
 @media (max-width:640px){
@@ -1466,6 +1473,9 @@ body > .rs-intro{z-index:2000}
   .rs-dd-reg{position:static;display:block;margin-bottom:6px}
   .rs-dd-nm{font-size:22px}
   .rs-dd-ph{font-size:21px;margin-top:8px}
+  /* keep the email at reading size, or it wraps and orphans the TLD */
+  .rs-dd-ph-sm{font-family:Archivo;font-weight:700;font-size:14.5px;line-height:1.45}
+  .rs-dd-c::before{display:none}
   .rs-dd-c:hover .rs-dd-needle{height:calc(100% - 36px)}
 }
 @media (prefers-reduced-motion:reduce){
