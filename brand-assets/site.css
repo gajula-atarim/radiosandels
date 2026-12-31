@@ -1386,3 +1386,7 @@ header:has(.rs-hdr){position:sticky;top:0;z-index:100}
   .rs-ft-col{min-width:0}
   .rs-ft-pt-h{margin-top:38px}
 }
+
+/* the intro moves itself onto <body> so no ancestor transform can clip it;
+   there it needs to outrank the sticky header's z-index */
+body > .rs-intro{z-index:2000}
