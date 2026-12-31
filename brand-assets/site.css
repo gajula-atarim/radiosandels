@@ -1563,3 +1563,21 @@ body > .rs-intro{z-index:2000}
   .rs-vs-track,.rs-vs-dots i{animation:none}
   .rs-vs-dots i:first-child{background:#FBEB1E}
 }
+
+/* ===== footer: tighter, and the watermark's top brought into view =====
+   The footer ran 1426px with large gaps between blocks, and "say hello" sat at
+   24vw with bottom:-6%, so its top 175px hid behind the link columns while its
+   bottom 86px bled off the edge — only the middle band ever showed. */
+.e-con.e-flex.rs-g[id="contact"]{--padding-block-start:64px}
+.rs-g[id="contact"]{padding-top:64px;padding-bottom:36px}
+#contact .rs-ft-top{margin-top:26px}
+#contact .rs-ft-pt-h{margin-top:34px}
+#contact .rs-ft-cols{margin-top:44px}
+#contact .rs-ft-bar{margin-top:26px}
+#contact .rs-ft-sig{margin-top:40px}
+/* smaller and barely bleeding, so the whole word reads below the columns */
+#contact .rs-wm{font-size:clamp(110px,18vw,300px);bottom:-2%;right:-1%}
+@media (max-width:780px){
+  #contact .rs-wm{font-size:clamp(78px,20vw,150px);bottom:-1%}
+  .rs-g[id="contact"]{padding-top:52px;padding-bottom:30px}
+}
