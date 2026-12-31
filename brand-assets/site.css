@@ -911,7 +911,11 @@ footer.elementor-location-footer,.ehf-footer footer{background:#0C0A08;color:#F6
 
 /* the intro's tuning dial is transiently wider than the viewport — clip it at the root */
 .rs-intro-host{position:relative;z-index:2000;height:0;max-width:100vw}
-.rs-intro,.rs-crt{overflow:hidden}
+.rs-intro,/* The kit caps the CRT at height:min(100vh,940px), so on any viewport taller
+   than 940px — every tablet in portrait — the static stops short and leaves a
+   black band below it. Fill the overlay instead. (Defect in the supplied kit:
+   the reference does the same.) */
+.rs-crt{overflow:hidden;height:100%!important;bottom:0}
 
 /* ===== MISSING FROM THE SUPPLIED KIT =====
    css/radio-sandels.css sets `.rs-dial{opacity:0;animation:rsDial 6.6s ease forwards}`
