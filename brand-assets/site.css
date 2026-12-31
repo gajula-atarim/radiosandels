@@ -1481,3 +1481,28 @@ body > .rs-intro{z-index:2000}
 @media (prefers-reduced-motion:reduce){
   .rs-dd-needle,.rs-dd-ph{transition:none}
 }
+
+/* ===== quote CTA: proof figures instead of the promo graphic =====
+   advertise-mainoskuva.jpg is 545x385 and 63% near-white, so on the ink
+   background it read as a glowing white card and could not be scaled up.
+   Replaced with the three figures from the tuning strip, which evidence the
+   claim at the moment someone decides whether to call. */
+.e-con.e-flex.rs-ad-i{--flex-basis:420px;max-width:none}
+.rs-proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%}
+.rs-proof-i{padding-left:22px;border-left:1px solid #241F16;min-width:0}
+.rs-proof-i:first-child{padding-left:0;border-left:0}
+.rs-proof-n{font-family:Anton;font-weight:400;font-size:42px;line-height:1;
+  letter-spacing:-.01em;color:#FBEB1E}
+.rs-proof-l{font-family:Archivo;font-size:11px;font-weight:800;letter-spacing:.2em;
+  text-transform:uppercase;color:#79736A;margin-top:9px;line-height:1.45}
+@media (max-width:1024px){
+  .rs-proof-n{font-size:34px}
+  .rs-proof-i{padding-left:16px}
+}
+@media (max-width:640px){
+  .e-con.e-flex.rs-ad-i{--flex-basis:100%;--width:100%}
+  .rs-proof{margin-top:4px}
+  .rs-proof-n{font-size:26px}
+  .rs-proof-l{font-size:9.5px;letter-spacing:.16em;margin-top:6px}
+  .rs-proof-i{padding-left:12px}
+}
