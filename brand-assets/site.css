@@ -922,7 +922,10 @@ footer.elementor-location-footer,.ehf-footer footer{background:#0C0A08;color:#F6
    but never defines @keyframes rsDial, so the frequency-tuning dial stayed invisible.
    Reconstructed to sit in the sweep window: rsSweep runs 27%->46%, the colour bars
    clear at 27%, and "SIGNAL LOCKED" (rsT2) lands at 46%. */
-@keyframes rsDial{0%,28%{opacity:0}33%,40%{opacity:1}44%,100%{opacity:0}}
+/* rsSweep lands on 106.3 at 46%, so holding the dial visible only to 40%
+   meant every frame the viewer saw had the needle still mid-sweep. Hold
+   through the landing and a beat after, then fade. */
+@keyframes rsDial{0%,28%{opacity:0}33%,52%{opacity:1}58%,100%{opacity:0}}
 /* timed against the kit's own stages: rsBars clears at 28%, rsSweep runs 27%->46%,
    rsT2 (SIGNAL LOCKED) starts at 44%. The dial owns the gap between them. */
 @media (prefers-reduced-motion: reduce){.rs-dial{animation:none;opacity:0}}
