@@ -1522,42 +1522,44 @@ body > .rs-intro{z-index:2000}
   .rs-ppl-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 
-/* ===== newsroom tile: full-width 16:9 auto-slider =====
-   Every team photo is 16:9 but the tile was portrait-shaped, so object-fit
-   cover showed only the middle of the group. Full width at the photos' own
-   ratio keeps the whole room in frame; three shots crossfade on a CSS-only
-   cycle, no script. */
-.e-con.e-flex.rs-tile-sm{--flex-basis:100%;--width:100%;--flex-grow:0;--flex-shrink:0}
-.rs-tile-sm{aspect-ratio:16/9;min-height:0;align-self:auto}
-/* the slider sits inside an Elementor widget wrapper that has no height, so
-   inset:0 resolved against a zero-height box and the images fell back to the
-   old min-height:300px. Stretch the wrapper to the tile first. */
-.rs-tile-sm .elementor-widget-html:has(.rs-ns),
-.rs-tile-sm .elementor-widget:has(.rs-ns){position:absolute;inset:0;margin:0;width:auto;height:auto}
-.rs-tile-sm .elementor-widget-html:has(.rs-ns) > .elementor-widget-container{height:100%}
-.rs-ns{position:absolute;inset:0;overflow:hidden;height:100%}
-.rs-tile-sm .rs-ns-s{min-height:0!important;height:100%!important;width:100%!important}
-.rs-ns-s{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;
-  opacity:0;animation:rsNs 18s linear infinite}
-.rs-ns-s:nth-child(2){animation-delay:6s}
-.rs-ns-s:nth-child(3){animation-delay:12s}
-@keyframes rsNs{0%,31%{opacity:1}36%,95%{opacity:0}100%{opacity:1}}
-.rs-ns-dots{position:absolute;right:20px;top:18px;z-index:3;display:flex;gap:7px}
-.rs-ns-dots i{width:7px;height:7px;border-radius:50%;background:rgba(246,241,231,.3);
-  animation:rsNsDot 18s linear infinite}
-.rs-ns-dots i:nth-child(2){animation-delay:6s}
-.rs-ns-dots i:nth-child(3){animation-delay:12s}
-@keyframes rsNsDot{0%,31%{background:#FBEB1E}36%,95%{background:rgba(246,241,231,.3)}
+/* ===== our voices: one frame, two slides that advance on their own =====
+   Was two tiles side by side — a wide one for Reijo and a narrow one for the
+   team. The team photos are all 16:9, so the narrow tile could only show the
+   middle of the group. One 16:9 frame now slides between the two, each slide
+   carrying its own caption. CSS only, no script. */
+.rs-tiles .rs-vs,.rs-vs{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;
+  border-radius:20px;border:1px solid #241F16;background:#0C0B08}
+.rs-vs-track{display:flex;width:200%;height:100%;
+  animation:rsVsTrack 16s cubic-bezier(.65,0,.3,1) infinite}
+.rs-vs-slide{position:relative;flex:0 0 50%;width:50%;height:100%;overflow:hidden}
+.rs-vs-slide img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.rs-vs-slide::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(to top,rgba(10,9,7,.94) 6%,rgba(10,9,7,.55) 34%,rgba(10,9,7,.05) 62%)}
+.rs-vs-cap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:34px 38px 32px;max-width:760px}
+.rs-vs-cap .rs-tile-n{font-family:Anton;font-weight:400;font-size:clamp(28px,3.1vw,46px);
+  line-height:1.04;color:#F6F1E7;margin-top:10px}
+.rs-vs-cap .rs-tile-p{margin:12px 0 0;max-width:560px;font-size:15.5px;line-height:1.6;color:#DCD6CA}
+.rs-vs-cap .rs-tile-s{margin-top:8px;font-size:15.5px;color:#DCD6CA}
+.rs-vs-hit{position:absolute;inset:0;z-index:3;display:block;text-indent:-9999px;overflow:hidden}
+.rs-vs-hit:focus-visible{outline:2px solid #FBEB1E;outline-offset:-6px}
+@keyframes rsVsTrack{0%,44%{transform:translateX(0)}50%,94%{transform:translateX(-50%)}
+  100%{transform:translateX(0)}}
+.rs-vs-dots{position:absolute;right:22px;top:20px;z-index:4;display:flex;gap:8px}
+.rs-vs-dots i{width:8px;height:8px;border-radius:50%;background:rgba(246,241,231,.32);
+  animation:rsVsDot 16s cubic-bezier(.65,0,.3,1) infinite}
+.rs-vs-dots i:nth-child(2){animation-delay:8s}
+@keyframes rsVsDot{0%,44%{background:#FBEB1E}50%,94%{background:rgba(246,241,231,.32)}
   100%{background:#FBEB1E}}
-/* the caption needs to clear the photo, not sit over the faces */
-.rs-tile-sm .rs-tile-cap{z-index:2}
-.rs-tile-sm .rs-tile-c{position:relative}
-@media (prefers-reduced-motion:reduce){
-  .rs-ns-s,.rs-ns-dots i{animation:none}
-  .rs-ns-s:first-child{opacity:1}
-  .rs-ns-dots i:first-child{background:#FBEB1E}
+/* pausing on hover lets someone finish reading the caption */
+.rs-vs:hover .rs-vs-track,.rs-vs:focus-within .rs-vs-track,
+.rs-vs:hover .rs-vs-dots i,.rs-vs:focus-within .rs-vs-dots i{animation-play-state:paused}
+@media (max-width:780px){
+  .rs-vs{aspect-ratio:4/3;border-radius:16px}
+  .rs-vs-cap{padding:24px 22px 22px}
+  .rs-vs-cap .rs-tile-p,.rs-vs-cap .rs-tile-s{font-size:14px}
+  .rs-vs-dots{right:14px;top:14px}
 }
-@media (max-width:640px){
-  .rs-tile-sm{aspect-ratio:4/3}
-  .rs-ns-dots{right:14px;top:14px}
+@media (prefers-reduced-motion:reduce){
+  .rs-vs-track,.rs-vs-dots i{animation:none}
+  .rs-vs-dots i:first-child{background:#FBEB1E}
 }
