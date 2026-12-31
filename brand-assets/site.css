@@ -1645,3 +1645,33 @@ a.rs-pill.rs-ghost-d:hover,a.rs-pill.rs-ghost-d:hover *{color:#0A0907!important}
 @media (prefers-reduced-motion:reduce){
   .rs-intro-host,.rs-intro,body > .rs-intro{display:none!important}
 }
+
+/* ===== one left edge for the whole page above 1440 =====
+   Sections are .rs-g{padding-inline:40} > .rs-inner{max-width:1440;margin:auto},
+   so their content sits at the centred box's edge. The hero and the stat strip
+   put that 40px INSIDE the centred box instead, landing 40px further in, and
+   the header had no centred box at all and stayed at 40. At 1877 that read as
+   header 40, sections 219, hero 259. All three now follow the section rule. */
+.e-con.e-flex.rs-hdr{--padding-inline-start:max(40px,calc((100% - 1440px) / 2));
+  --padding-inline-end:max(40px,calc((100% - 1440px) / 2))}
+.rs-hdr{padding-inline:max(40px,calc((100% - 1440px) / 2))}
+
+.e-con.e-flex.rs-hero{--padding-inline-start:40px;--padding-inline-end:40px}
+.e-con.e-flex.rs-hcard{--padding-inline-start:0px;--padding-inline-end:0px}
+.rs-hcard{padding-inline:0}
+
+.e-con.e-flex.rs-st{--padding-inline-start:40px;--padding-inline-end:40px}
+.e-con.e-flex.rs-st-grid{--padding-inline-start:0px;--padding-inline-end:0px}
+
+@media (max-width:1100px){
+  .e-con.e-flex.rs-hdr{--padding-inline-start:28px;--padding-inline-end:28px}
+  .rs-hdr{padding-inline:28px}
+  .e-con.e-flex.rs-hero{--padding-inline-start:28px;--padding-inline-end:28px}
+  .e-con.e-flex.rs-st{--padding-inline-start:28px;--padding-inline-end:28px}
+}
+@media (max-width:780px){
+  .e-con.e-flex.rs-hdr{--padding-inline-start:20px;--padding-inline-end:20px}
+  .rs-hdr{padding-inline:20px}
+  .e-con.e-flex.rs-hero{--padding-inline-start:20px;--padding-inline-end:20px}
+  .e-con.e-flex.rs-st{--padding-inline-start:20px;--padding-inline-end:20px}
+}
