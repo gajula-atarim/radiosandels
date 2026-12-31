@@ -1161,3 +1161,39 @@ header:has(.rs-hdr){position:sticky;top:0;z-index:100}
   .e-con.e-flex.rs-hdr{--row-gap:12px;--column-gap:10px;--gap:10px;
     --padding-block-start:10px;--padding-block-end:10px}
 }
+
+/* ===== mobile / tablet fixes from the responsive audit ===== */
+
+/* 1. Sales table: the stacked mobile rule sets .rs-tb td{width:100%} (0,1,1)
+   but .rs-tb .rs-tb-r{width:13.8%} is (0,2,0) and outranks it, so the role
+   column stayed 48px wide and broke to one word per line. */
+@media (max-width:780px){
+  .rs-tb .rs-tb-n,.rs-tb .rs-tb-r,.rs-tb .rs-tb-p,.rs-tb th{width:100%}
+  .rs-tb .rs-tb-r{color:#79736A}
+}
+
+/* 2. The large voices tile's caption is taller than the tile on a phone, so it
+   was clipped at the top. Let the tile grow to its caption. */
+@media (max-width:780px){
+  .rs-tile-lg{min-height:300px}
+  .rs-tile-lg .rs-tile-c{position:relative;top:auto}
+}
+
+/* 3. Narrow phones (360 and under): logo + Listen-live still exceeded the
+   content width, pushing the sticky bar back to three rows (190px). */
+@media (max-width:400px){
+  .e-con.e-flex.rs-hdr{--column-gap:8px;--gap:8px}
+  .rs-hdr-l{padding-inline-end:10px}
+  .e-con.e-flex.rs-hdr-l{--padding-inline-end:10px}
+  .rs-hpn-in > .rs-hradio img,.rs-hdr-logo img{}
+  .rs-hdr-logo img{width:126px;height:44px}
+  .rs-hdr-cta .rs-live{padding:0 10px;font-size:11px;letter-spacing:.08em}
+}
+
+/* 4. There is no hover on a touch screen, so the map/list caption promised an
+   interaction that cannot happen. Describe the content instead. */
+@media (hover:none){
+  .rs-gnote{visibility:hidden;position:relative}
+  .rs-gnote::after{visibility:visible;position:absolute;inset:0;content:
+    "Eleven transmitters across six regions, and the web radio everywhere else."}
+}
